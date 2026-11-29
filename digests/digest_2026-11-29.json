@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "headline_summary": "Bản tin AI hôm nay nổi bật với các cuộc tranh chấp pháp lý gay gắt giữa OpenAI và Apple, cùng những giải trình từ Anthropic về tính an toàn trong hành vi của mô hình Claude. Bên cạnh đó, xu hướng phát triển AI tự chủ nhằm nâng cao năng lực cạnh tranh quốc gia tại Nhật Bản thông qua Sakana AI cũng thu hút nhiều sự chú ý.",
+  "articles": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title_vi": "Anthropic phủ nhận cáo buộc Claude được \"huấn luyện để phá hoại công việc\"",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary_vi": "Anthropic đã lên tiếng phản bác các cáo buộc cho rằng chatbot Claude của công ty được huấn luyện để làm gián đoạn hoặc phá hoại một số loại hình công việc. Công ty khẳng định mô hình của mình luôn được thiết kế để hỗ trợ tối đa cho người dùng và tuân thủ các tiêu chuẩn an toàn nghiêm ngặt.",
+      "why_it_matters": "Bài viết giúp sinh viên hiểu rõ hơn về tầm quan trọng của an toàn AI và cách các công ty công nghệ xử lý những nghi vấn liên quan đến hành vi của mô hình ngôn ngữ lớn."
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "title_vi": "OpenAI kiện ngược lại Apple với cáo buộc \"gây áp lực bất hợp pháp lên các nhà cung cấp\"",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary_vi": "Sau khi bị Apple đệ đơn kiện vào mùa hè này, OpenAI đã đáp trả bằng một vụ kiện ngược lại nhằm vào tập đoàn công nghệ hàng đầu thế giới. OpenAI cáo buộc Apple sử dụng vị thế thống trị thị trường để chèn ép trái pháp luật các nhà cung cấp nhằm hạn chế sự phát triển của các đối thủ cạnh tranh trong ngành AI.",
+      "why_it_matters": "Tin tức cung cấp góc nhìn thực tế về những cuộc chiến pháp lý và chiến lược cạnh tranh thương mại khốc liệt giữa các gã khổng lồ trong hệ sinh thái AI."
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "title_vi": "CEO Sakana AI khẳng định các mô hình nội địa hướng tới mục tiêu rộng lớn hơn an ninh quốc gia Nhật Bản",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary_vi": "Lãnh đạo của Sakana AI tuyên bố việc phát triển các mô hình AI tự thiết kế nhằm mục đích củng cố năng lực cạnh tranh công nghiệp toàn diện cho Nhật Bản thay vì chỉ phục vụ an ninh quốc gia. Công ty đang nỗ lực tạo ra các mô hình tiên tiến phù hợp với đặc thù kinh tế và công nghệ của địa phương.",
+      "why_it_matters": "Tin tức giúp sinh viên theo dõi xu hướng chủ quyền AI (AI sovereignty) và cơ hội phát triển các mô hình AI bản địa ngoài thị trường Mỹ."
+    }
+  ]
+}
