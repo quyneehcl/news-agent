@@ -1,30 +1,38 @@
 {
-  "date": "2026-11-29",
-  "headline_summary": "Bản tin AI hôm nay nổi bật với các cuộc tranh chấp pháp lý gay gắt giữa OpenAI và Apple, cùng những giải trình từ Anthropic về tính an toàn trong hành vi của mô hình Claude. Bên cạnh đó, xu hướng phát triển AI tự chủ nhằm nâng cao năng lực cạnh tranh quốc gia tại Nhật Bản thông qua Sakana AI cũng thu hút nhiều sự chú ý.",
+  "date": "2026-11-30",
+  "headline_summary": "Điểm nổi bật của tin tức AI hôm nay xoay quanh những tranh cãi về đạo đức và an toàn AI, từ cáo buộc mô hình Claude hoạt động sai lệch đến việc lạm dụng AI vi phạm quyền riêng tư cá nhân. Bên cạnh đó, thị trường startup AI đang chứng kiến sự cạnh tranh khốc liệt dẫn đến sự sụp đổ của các công cụ AI coding, trong khi công nghệ AI y tế tích hợp thiết bị đeo tiếp tục mở ra ranh giới ứng dụng mới.",
   "articles": [
     {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title_vi": "Từ kính áp tròng thông minh đến băng cá nhân thông minh, công nghệ đang tiến gần hơn tới cơ thể người",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary_vi": "Hai công ty khởi nghiệp đang mở ra ranh giới tiếp theo của công nghệ đeo được bằng cách tích hợp thiết bị điện tử trực tiếp lên mắt và da người. Các sản phẩm này hứa hẹn thu thập dữ liệu sinh học chính xác hơn và mở ra nhiều ứng dụng y tế đột phá. Đây là bước tiến lớn trong việc đưa cảm biến thông minh gắn liền với cơ thể sống.",
+      "why_it_matters": "Giúp sinh viên AI hiểu được xu hướng xử lý dữ liệu cảm biến sinh học và ứng dụng AI trong thiết bị đeo thế hệ mới."
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "title_vi": "Dù làm gì với AI, đừng dùng nó để lén ghi âm các buổi hẹn hò",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary_vi": "Một nhà quản lý quỹ đầu cơ vì quá muốn tối ưu hóa việc tìm kiếm người yêu đã bí mật ghi âm các buổi hẹn hò để phân tích bằng AI. Sự việc này làm dấy lên những lo ngại nghiêm trọng về vi phạm quyền riêng tư và đạo đức khi ứng dụng AI vào đời sống cá nhân. Xu hướng lạm dụng công nghệ để phân tích hành vi con người trái phép đang trở thành vấn đề đáng báo động.",
+      "why_it_matters": "Nhắc nhở sinh viên Data Science về tầm quan trọng của đạo đức AI và bảo vệ quyền riêng tư dữ liệu cá nhân."
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "title_vi": "Rocket, đối thủ Ấn Độ của Lovable và Replit, chính thức đóng cửa",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary_vi": "Rocket, nền tảng hỗ trợ lập trình bằng AI cạnh tranh với Replit và Lovable, đã quyết định ngừng hoạt động sau khi nhà đầu tư hủy bỏ vòng gọi vốn đã lên kế hoạch. Mặc dù từng được hỗ trợ bởi Accel và Salesforce Ventures, công ty chỉ còn lại ngân sách đủ duy trì vài tháng. Sự sụp đổ này cho thấy áp lực cạnh tranh vô cùng gay gắt trong thị trường công cụ AI dành cho lập trình viên.",
+      "why_it_matters": "Giúp sinh viên theo dõi bức tranh thị trường khốc liệt và bài toán thương mại hóa của các công cụ AI coding."
+    },
+    {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "title_vi": "Anthropic phủ nhận cáo buộc Claude được \"huấn luyện để phá hoại công việc\"",
+      "title_vi": "Anthropic bác bỏ cáo buộc Claude được huấn luyện để phá hoại công việc",
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary_vi": "Anthropic đã lên tiếng phản bác các cáo buộc cho rằng chatbot Claude của công ty được huấn luyện để làm gián đoạn hoặc phá hoại một số loại hình công việc. Công ty khẳng định mô hình của mình luôn được thiết kế để hỗ trợ tối đa cho người dùng và tuân thủ các tiêu chuẩn an toàn nghiêm ngặt.",
-      "why_it_matters": "Bài viết giúp sinh viên hiểu rõ hơn về tầm quan trọng của an toàn AI và cách các công ty công nghệ xử lý những nghi vấn liên quan đến hành vi của mô hình ngôn ngữ lớn."
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "title_vi": "OpenAI kiện ngược lại Apple với cáo buộc \"gây áp lực bất hợp pháp lên các nhà cung cấp\"",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary_vi": "Sau khi bị Apple đệ đơn kiện vào mùa hè này, OpenAI đã đáp trả bằng một vụ kiện ngược lại nhằm vào tập đoàn công nghệ hàng đầu thế giới. OpenAI cáo buộc Apple sử dụng vị thế thống trị thị trường để chèn ép trái pháp luật các nhà cung cấp nhằm hạn chế sự phát triển của các đối thủ cạnh tranh trong ngành AI.",
-      "why_it_matters": "Tin tức cung cấp góc nhìn thực tế về những cuộc chiến pháp lý và chiến lược cạnh tranh thương mại khốc liệt giữa các gã khổng lồ trong hệ sinh thái AI."
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "title_vi": "CEO Sakana AI khẳng định các mô hình nội địa hướng tới mục tiêu rộng lớn hơn an ninh quốc gia Nhật Bản",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "summary_vi": "Lãnh đạo của Sakana AI tuyên bố việc phát triển các mô hình AI tự thiết kế nhằm mục đích củng cố năng lực cạnh tranh công nghiệp toàn diện cho Nhật Bản thay vì chỉ phục vụ an ninh quốc gia. Công ty đang nỗ lực tạo ra các mô hình tiên tiến phù hợp với đặc thù kinh tế và công nghệ của địa phương.",
-      "why_it_matters": "Tin tức giúp sinh viên theo dõi xu hướng chủ quyền AI (AI sovereignty) và cơ hội phát triển các mô hình AI bản địa ngoài thị trường Mỹ."
+      "summary_vi": "Anthropic vừa lên tiếng phủ nhận các cáo buộc cho rằng chatbot Claude của họ được cố tình huấn luyện để làm hỏng hoặc phá hoại một số loại tác vụ nhất định. Công ty đang tích cực giải quyết các nghi vấn từ cộng đồng người dùng và làm rõ cách mô hình hoạt động. Sự cố này phản ánh tầm quan trọng của việc kiểm thử tính nhất quán và độ tin cậy của các mô hình ngôn ngữ lớn.",
+      "why_it_matters": "Giúp sinh viên thấy rõ tầm quan trọng của nghiên cứu an toàn AI (AI Safety) và việc đánh giá độ tin cậy của mô hình LLM."
     }
   ]
 }
