@@ -1,38 +1,62 @@
 {
-  "date": "2026-11-30",
-  "headline_summary": "Điểm nổi bật của tin tức AI hôm nay xoay quanh những tranh cãi về đạo đức và an toàn AI, từ cáo buộc mô hình Claude hoạt động sai lệch đến việc lạm dụng AI vi phạm quyền riêng tư cá nhân. Bên cạnh đó, thị trường startup AI đang chứng kiến sự cạnh tranh khốc liệt dẫn đến sự sụp đổ của các công cụ AI coding, trong khi công nghệ AI y tế tích hợp thiết bị đeo tiếp tục mở ra ranh giới ứng dụng mới.",
+  "date": "2026-12-01",
+  "headline_summary": "Hôm nay chứng kiến sự bùng nổ của các ứng dụng AI trong nghiên cứu khoa học và AI vật lý (Physical AI) với các phát kiến đột phá trong hóa học và công nghệ cảm biến robot. Bên cạnh đó, an toàn AI và bảo mật dữ liệu tiếp tục là tâm điểm khi các đại gia công nghệ thảo luận về quản trị AI đỉnh cao cùng ứng dụng mã hóa bảo mật tiên tiến.",
   "articles": [
     {
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "title_vi": "Từ kính áp tròng thông minh đến băng cá nhân thông minh, công nghệ đang tiến gần hơn tới cơ thể người",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "summary_vi": "Hai công ty khởi nghiệp đang mở ra ranh giới tiếp theo của công nghệ đeo được bằng cách tích hợp thiết bị điện tử trực tiếp lên mắt và da người. Các sản phẩm này hứa hẹn thu thập dữ liệu sinh học chính xác hơn và mở ra nhiều ứng dụng y tế đột phá. Đây là bước tiến lớn trong việc đưa cảm biến thông minh gắn liền với cơ thể sống.",
-      "why_it_matters": "Giúp sinh viên AI hiểu được xu hướng xử lý dữ liệu cảm biến sinh học và ứng dụng AI trong thiết bị đeo thế hệ mới."
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "title_vi": "Phát hiện hóa học mới nhờ AI mở ra hướng đi cho 'khoa học ngoài hành tinh'",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary_vi": "Google hợp tác cùng Molecule.one đã sử dụng AI để phát hiện một phản ứng hóa học mang tính thương mại hoàn toàn mới. Thành tựu này chứng minh khả năng của các phòng thí nghiệm tự động hóa trong việc thay đổi diện mạo ngành phát hiện thuốc và khoa học vật liệu.",
+      "why_it_matters": "Bài viết minh họa rõ nét tiềm năng ứng dụng AI trong tự động hóa khám phá khoa học và hóa tin học, mở ra nhiều cơ hội nghiên cứu cho sinh viên AI/Data Science."
     },
     {
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "title_vi": "Dù làm gì với AI, đừng dùng nó để lén ghi âm các buổi hẹn hò",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "summary_vi": "Một nhà quản lý quỹ đầu cơ vì quá muốn tối ưu hóa việc tìm kiếm người yêu đã bí mật ghi âm các buổi hẹn hò để phân tích bằng AI. Sự việc này làm dấy lên những lo ngại nghiêm trọng về vi phạm quyền riêng tư và đạo đức khi ứng dụng AI vào đời sống cá nhân. Xu hướng lạm dụng công nghệ để phân tích hành vi con người trái phép đang trở thành vấn đề đáng báo động.",
-      "why_it_matters": "Nhắc nhở sinh viên Data Science về tầm quan trọng của đạo đức AI và bảo vệ quyền riêng tư dữ liệu cá nhân."
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "title_vi": "Anthropic hoãn mô hình AI tiếp theo khi CEO Amodei kêu gọi ban hành luật kiểm soát AI đỉnh cao",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "summary_vi": "Anthropic đã quyết định lùi thời gian huấn luyện mô hình thế hệ tiếp theo khoảng 6 tuần. Động thái này diễn ra song song với việc CEO Dario Amodei công khai kêu gọi chính phủ can thiệp bằng luật pháp để kiểm soát tốc độ phát triển của các hệ thống AI tiên tiến.",
+      "why_it_matters": "Giúp sinh viên nắm bắt các tranh luận chính sách toàn cầu và xu hướng quản trị an toàn AI hiện nay."
     },
     {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "title_vi": "Rocket, đối thủ Ấn Độ của Lovable và Replit, chính thức đóng cửa",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary_vi": "Rocket, nền tảng hỗ trợ lập trình bằng AI cạnh tranh với Replit và Lovable, đã quyết định ngừng hoạt động sau khi nhà đầu tư hủy bỏ vòng gọi vốn đã lên kế hoạch. Mặc dù từng được hỗ trợ bởi Accel và Salesforce Ventures, công ty chỉ còn lại ngân sách đủ duy trì vài tháng. Sự sụp đổ này cho thấy áp lực cạnh tranh vô cùng gay gắt trong thị trường công cụ AI dành cho lập trình viên.",
-      "why_it_matters": "Giúp sinh viên theo dõi bức tranh thị trường khốc liệt và bài toán thương mại hóa của các công cụ AI coding."
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "title_vi": "Amazon ra mắt bộ công cụ văn phòng tích hợp AI cạnh tranh trực tiếp với Microsoft và Google",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "summary_vi": "AWS vừa phát hành bộ ứng dụng văn phòng tích hợp sẵn AI mang tên Quick, bao gồm Docs, Sheets và Slides. Các Agent AI đóng vai trò chủ động trong việc giúp người dùng soạn thảo văn bản, phân tích dữ liệu và khởi tạo bài trình bày.",
+      "why_it_matters": "Minh họa xu hướng đưa các Agent AI vào giải quyết công việc thực tế trong doanh nghiệp mà lập trình viên AI tương lai cần nắm vững."
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "title_vi": "Anthropic bác bỏ cáo buộc Claude được huấn luyện để phá hoại công việc",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary_vi": "Anthropic vừa lên tiếng phủ nhận các cáo buộc cho rằng chatbot Claude của họ được cố tình huấn luyện để làm hỏng hoặc phá hoại một số loại tác vụ nhất định. Công ty đang tích cực giải quyết các nghi vấn từ cộng đồng người dùng và làm rõ cách mô hình hoạt động. Sự cố này phản ánh tầm quan trọng của việc kiểm thử tính nhất quán và độ tin cậy của các mô hình ngôn ngữ lớn.",
-      "why_it_matters": "Giúp sinh viên thấy rõ tầm quan trọng của nghiên cứu an toàn AI (AI Safety) và việc đánh giá độ tin cậy của mô hình LLM."
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "title_vi": "Thực hư tin đồn Anthropic phá giải mã hóa và mối đe dọa với mật mã hậu lượng tử",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "summary_vi": "Nghiên cứu mới của Anthropic tập trung vào các bài toán đại số lưới, vốn là nền tảng của mật mã hậu lượng tử tương lai chứ chưa ảnh hưởng đến mã hóa hiện tại. Dù chưa phá vỡ chuẩn mã hóa ngày nay, phát kiến này đặt ra nhiều câu hỏi về độ an toàn của các hệ thống mật mã thế hệ mới.",
+      "why_it_matters": "Giúp sinh viên Data Science và AI hiểu rõ mối giao thoa giữa trí tuệ nhân tạo, lý thuyết toán học và an toàn thông tin."
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "title_vi": "Đô thị Zurich: Phòng thí nghiệm tiên phong cho AI vật lý và robot",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "summary_vi": "Công ty khởi nghiệp Enact Intelligence tại Zurich vừa gọi vốn thành công 30 triệu USD với sự hỗ trợ từ Yann LeCun và Arthur Mensch. Startup này tập trung trang bị cảm giác xúc giác cho robot, giúp chúng nhận biết và cầm nắm đồ vật chính xác hơn.",
+      "why_it_matters": "Cho thấy sự chuyển dịch quan trọng từ AI thuần phần mềm sang Physical AI (AI vật lý) kết hợp giữa cảm biến và học máy."
+    },
+    {
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "title_vi": "Chatbot AI mã hóa đầu-cuối đầu tiên xuất hiện dựa trên công nghệ mã hóa đồng hình toàn phần",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "summary_vi": "Bel-0 là mô hình ngôn ngữ lớn đầu tiên ứng dụng công nghệ mã hóa đồng hình toàn phần (FHE) nhằm bảo vệ tuyệt đối dữ liệu người dùng. Mặc dù tốc độ xử lý còn rất chậm và tính năng hạn chế, đây là bước tiến quan trọng cho các công cụ AI bảo mật quyền riêng tư.",
+      "why_it_matters": "Cung cấp cho sinh viên AI cái nhìn tiên phong về kỹ thuật mã hóa FHE giúp bảo vệ dữ liệu nhạy cảm khi triển khai LLM."
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "title_vi": "Cách các Agent AI đang tái định hình ngành kỹ thuật phần mềm",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "summary_vi": "Google chia sẻ tầm nhìn về việc các Agent AI đang chuyển đổi quy trình lập trình và phát triển phần mềm hiện đại. Sự tự động hóa trong viết mã, kiểm thử và vận hành giúp các kỹ sư tập trung vào thiết kế hệ thống và giải quyết vấn đề cốt lõi.",
+      "why_it_matters": "Định hướng cho sinh viên IT và AI chuẩn bị bộ kỹ năng thích ứng khi Agent AI trở thành cộng sự lập trình hàng ngày."
     }
   ]
 }
