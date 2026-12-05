@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-04",
-  "headline_summary": "Tiêu điểm tin tức AI hôm nay nổi bật với các nghiên cứu đột phá về lý thuyết mô hình như cơ chế chú ý tuyến tính Born Attention và tính định danh của kiến trúc LLaMA. Bên cạnh đó, các doanh nghiệp AI liên tục cập nhật công cụ lập trình và API, trong khi ngành công nghiệp bán dẫn AI đối mặt với sức ép pháp lý gay gắt tại Thượng viện Mỹ.",
+  "date": "2026-12-05",
+  "headline_summary": "Xu hướng nổi bật hôm nay tập trung mạnh vào việc đánh giá và tối ưu hóa các hệ thống AI Agent trong môi trường làm việc doanh nghiệp thực tế, bên cạnh những chuyển biến quan trọng về hạ tầng chip và pháp lý của các ông lớn công nghệ. Ngoài ra, các nghiên cứu mới đang chú trọng vào tính an toàn, khả năng nén tri thức và tích hợp tự động hóa mã nguồn vào các framework hiện có.",
   "articles": [
     {
-      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-      "title_vi": "Born Attention là Tuyến tính: Cơ chế Chú ý Phân bậc Dưới bình phương Chính xác từ Đo lường Lượng tử",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.02459",
-      "summary_vi": "Nghiên cứu đề xuất cơ chế chú ý Born-rule dựa trên xác suất đo lường lượng tử, giúp đưa độ phức tạp tính toán của Transformer về dạng tuyến tính mà không cần xấp xỉ. Phương pháp này cho phép suy luận với bộ nhớ trạng thái cố định và đạt tốc độ tính toán tuyến tính thực sự trên chuỗi dữ liệu dài.",
-      "why_it_matters": "Bài báo gợi mở hướng nghiên cứu kết hợp lý thuyết lượng tử để giải quyết triệt để nút thắt chi phí tính toán quadratic của cơ chế Attention truyền thống."
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "title_vi": "ORGWorld: Bộ tiêu chuẩn đánh giá AI Agent đóng vai trò như đồng nghiệp trong môi trường doanh nghiệp thực tế",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "summary_vi": "Nghiên cứu giới thiệu ORGWorld, bộ bộ tiêu chuẩn gồm 56 môi trường công ty mô phỏng nhằm đánh giá khả năng tự chủ của các AI agent trong công việc văn phòng. Bộ công cụ kiểm tra xem agent có thể tự suy luận nghĩa vụ, sắp xếp lại ưu tiên công việc khi hoàn cảnh thay đổi và phối hợp với đồng nghiệp dưới áp lực thời gian mà không cần giám sát liên tục hay không.",
+      "why_it_matters": "Giúp sinh viên hình dung rõ hơn về tiêu chuẩn đánh giá AI agent trong thực tế khi chúng được đưa vào môi trường doanh nghiệp thay vì chỉ giải các tác vụ đơn lẻ."
     },
     {
-      "title": "Identifiability of LLaMA-style decoders",
-      "title_vi": "Tính định danh của kiến trúc giải mã dòng LLaMA",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.02679",
-      "summary_vi": "Các tác giả chứng minh toán học rằng một bộ giải mã kiến trúc LLaMA được xác định duy nhất bởi hàm số mà nó tính toán trên các token mềm, ngoại trừ một nhóm chuẩn độ cụ thể. Kết quả này mang lại cơ sở lý thuyết vững chắc giúp hiểu rõ bản chất biểu diễn nội tại của các mô hình ngôn ngữ lớn.",
-      "why_it_matters": "Cung cấp nền tảng lý thuyết quan trọng cho sinh viên muốn đi sâu vào giải thích học máy (Interpretability) và hiểu bản chất toán học của các LLM phổ biến."
+      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "title_vi": "TagOut: An toàn giới hạn công cụ của AI Agent mà không gây từ chối vô lý hay hứa suông",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04470",
+      "summary_vi": "Các tác giả đề xuất TagOut, một phương pháp phòng thủ không cần huấn luyện lại nhằm kiểm soát các công cụ mà agent được phép dùng ở thời điểm thực thi. Giải pháp này khắc phục tình trạng mô hình từ chối cả các yêu cầu vô hại hoặc hứa hẹn thực hiện công việc bằng công cụ đã bị vô hiệu hóa.",
+      "why_it_matters": "Cung cấp một giải pháp thiết thực cho bài toán kiểm soát quyền hạn và độ tin cậy của agent khi xây dựng ứng dụng AI trong thực tế."
     },
     {
-      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
-      "title_vi": "Đánh giá độ chính xác chỉ dựa trên đáp án là sai lệch: Giao thức khoảng trống xác minh chống đoán mò cho các bài toán Olympic",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.02543",
-      "summary_vi": "Nghiên cứu chỉ ra việc kiểm tra đáp số cuối cùng của LLM khi giải toán Olympic dễ gây đánh giá sai lệch do mô hình có thể đoán trúng đáp án mà không có lời giải đúng. Tác giả đề xuất giao thức khoảng trống xác minh nhiều giai đoạn giúp đo lường chính xác năng lực suy luận thực tế của mô hình.",
-      "why_it_matters": "Giúp sinh viên rèn luyện tư duy phản biện khi thiết kế benchmark và kiểm thử độ tin cậy của mô hình AI."
+      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+      "title_vi": "Paper2Frame: Tự động chuyển đổi bài báo nghiên cứu thành mã nguồn tương thích với framework sẵn có",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04688",
+      "summary_vi": "Khác với các hệ thống chuyển bài báo thành code độc lập trước đây, Paper2Frame cho phép AI agent đọc thuật toán từ bài báo và cài đặt nó trực tiếp vào một hệ thống framework phần mềm dùng chung. Điều này giúp tái sử dụng các thành phần cơ sở và đảm bảo quy trình đánh giá nhất quán với mã nguồn hiện có.",
+      "why_it_matters": "Phương pháp này hỗ trợ đắc lực cho sinh viên và nhà nghiên cứu AI trong việc tái hiện (reproduce) các thuật toán mới vào mã nguồn dự án của mình nhanh chóng."
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "title_vi": "Giới thiệu tính năng cập nhật chỉ thị giữa hội thoại trong Gemini API",
-      "source": "Google AI Blog",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary_vi": "Google cập nhật Gemini API cho phép nhà phát triển thay đổi hệ thống chỉ thị (system instructions) và công cụ (tools) ngay trong quá trình hội thoại đang diễn ra. Tính năng này giúp ứng dụng AI điều chỉnh linh hoạt ngữ cảnh phản hồi mà không cần khởi tạo lại phiên làm việc.",
-      "why_it_matters": "Đây là kỹ năng thực tế cần thiết cho sinh viên khi xây dựng các ứng dụng AI Agent có khả năng thích ứng linh hoạt theo thời gian thực."
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "title_vi": "Nén tri thức và tái sử dụng trong AI cùng đóng góp của con người đối với toán học",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "summary_vi": "Bài báo đặt vấn đề về việc liệu tri thức do các hệ thống AI tạo ra có đủ mức độ nén và tính cấu trúc để các công trình nghiên cứu sau này tiếp tục tái sử dụng hay không. Nhờ các thư viện toán học hình thức, nghiên cứu đo lường độ phụ thuộc và mức độ cô đọng của các định lý để phục vụ sự phát triển lâu dài của khoa học.",
+      "why_it_matters": "Mở ra góc nhìn sâu sắc về cách AI không chỉ giải toán mà còn phải đóng góp tri thức mang tính bền vững và tái sử dụng cho cộng đồng khoa học."
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "title_vi": "Uy tín của CEO Nvidia Jensen Huang bị chất vấn gay gắt tại Thượng viện Mỹ",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "title_vi": "TSMC rót thêm 100 tỷ USD vào nhà máy Arizona do nhu cầu chip AI tăng vọt",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "summary_vi": "CEO Nvidia Jensen Huang đối mặt với phiên chất vấn kéo dài tại Thượng viện Mỹ liên quan đến vấn đề rò rỉ chip AI sang Trung Quốc và quản trị doanh nghiệp. Sự việc gây chấn động ngành bán dẫn và làm dấy lên những lo ngại lớn về quản lý chuỗi cung ứng phần cứng AI toàn cầu.",
-      "why_it_matters": "Giúp sinh viên hình dung được bức tranh toàn cảnh về tác động của địa chính trị và quy định pháp lý đối với hạ tầng phần cứng AI."
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary_vi": "TSMC quyết định đầu tư thêm 100 tỷ USD vào cơ sở sản xuất bán dẫn tại bang Arizona (Mỹ) để đáp ứng cơn khát phần cứng AI trên toàn cầu. Động thái này phản ánh áp lực chuỗi cung ứng khổng lồ khi các mô hình AI ngày càng tiêu tốn năng lượng tính toán.",
+      "why_it_matters": "Cho thấy hạ tầng phần cứng bán dẫn tiếp tục là trụ cột quan trọng quyết định tốc độ phát triển của toàn bộ ngành công nghệ AI."
     },
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "title_vi": "OpenAI hủy bỏ quyết định ngừng dịch vụ với Cursor sau thỏa thuận mới với SpaceX",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title_vi": "Doanh thu quy năm của OpenAI được cho là chạm mốc 50 tỷ USD",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "summary_vi": "OpenAI đã rút lại quyết định cắt quyền truy cập dịch vụ đối với công cụ lập trình AI Cursor sau khi đạt được thỏa thuận hợp tác mới với SpaceX. Động thái này đảm bảo sự gián đoạn tối thiểu cho cộng đồng lập trình viên đang sử dụng Cursor tích hợp mô hình của OpenAI.",
-      "why_it_matters": "Minh họa sự phụ thuộc và mối quan hệ thương mại phức tạp giữa các công cụ lập trình AI hỗ trợ developer và các nhà cung cấp mô hình nền tảng."
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary_vi": "Doanh thu tính theo năm của OpenAI báo cáo đạt mức 50 tỷ USD, dù đà tăng trưởng trong quý gần nhất có dấu hiệu chững lại. Công ty cũng ghi nhận sự thay đổi trong nguồn thu từ quảng cáo và một số sự cố thanh toán liên quan đến hai mô hình hàng đầu mới ra mắt.",
+      "why_it_matters": "Giúp sinh viên nắm bắt bức tranh tài chính và quy mô thương mại hóa thực tế của công ty hàng đầu trong lĩnh vực GenAI."
     },
     {
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "title_vi": "Đơn khiếu nại mới về quyền con người nhắm vào lượng phát thải carbon của OpenAI",
-      "source": "Wired AI",
-      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "summary_vi": "Một đơn khiếu nại gửi lên Liên Hợp Quốc cảnh báo rằng lượng phát thải carbon từ hạ tầng tính toán của OpenAI có thể tương đương phát thải của một quốc gia trung bình vào năm 2030. Việc này tạo áp lực lớn buộc các công ty AI phải minh bạch hóa năng lượng tiêu thụ.",
-      "why_it_matters": "Nhắc nhở sinh viên Data Science về khía cạnh AI xanh (Green AI) và trách nhiệm tối ưu hóa chi phí môi trường khi huấn luyện mô hình lớn."
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "title_vi": "Trong báo cáo SEC mới, Nvidia đổ lỗi cho cấp lãnh đạo khi cuộc điều tra ông Jensen Huang tiếp diễn",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary_vi": "Nvidia đã giải thích việc chậm nộp báo cáo tài chính quý là do vấn đề xuất phát từ văn hóa và sự quản lý của cấp lãnh đạo. Công ty đang phải đối mặt với áp lực lớn sau những phiên điều tra của Thượng viện Mỹ liên quan đến CEO Jensen Huang và nghi vấn buôn lậu chip.",
+      "why_it_matters": "Bài học quan trọng về rủi ro pháp lý và quản trị doanh nghiệp đối với các tập đoàn công nghệ cung cấp hạ tầng AI cốt lõi."
     }
   ]
 }
