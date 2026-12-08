@@ -1,54 +1,62 @@
 {
-  "date": "2026-12-07",
-  "headline_summary": "Thị trường AI hôm nay ghi nhận những diễn biến quan trọng về an toàn và quy định công nghệ, từ lời cảnh báo về giới hạn của công cụ phát hiện AI đến phản ứng của OpenAI và Anthropic trước lỗ hổng mật mã mới. Bên cạnh đó, các nền tảng số như Tidal bắt đầu quyết liệt thanh lọc nội dung AI kém chất lượng, trong khi sự cạnh tranh khốc liệt tiếp tục đào thải các startup lập trình AI kém bền vững.",
+  "date": "2026-12-08",
+  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào nghiên cứu tối ưu hóa bộ nhớ và kiến trúc chú ý (Attention) cho các đại lý AI (LLM Agents), bên cạnh các cảnh báo về rủi ro và an toàn trong cuộc đua phát triển AI. Ngoài ra, việc ứng dụng đại lý AI vào thực tế sản xuất và dịch vụ thương mại tiếp tục mở rộng nhanh chóng.",
   "articles": [
     {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "title_vi": "Nomi-Mem: Kiến trúc tự tổ chức bộ nhớ thưa - dày lấy cảm hứng từ não bộ cho các đại lý LLM",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "summary_vi": "Bài báo đề xuất Nomi-Mem, một hệ thống bộ nhớ cho agent LLM lấy cảm hứng từ sự tương tác giữa hải mã và vỏ não ở con người. Mô hình giúp duy trì và truy xuất thông tin quan trọng qua các tương tác dài hạn bằng cách kết hợp bộ nhớ thưa và dày một cách linh hoạt.",
+      "why_it_matters": "Giúp sinh viên nắm bắt được các hướng nghiên cứu mới nhất trong việc giải quyết bài toán bộ nhớ dài hạn cho agent LLM."
+    },
+    {
+      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+      "title_vi": "Level of Detail Attention: Phân bổ độ phân giải thay vì loại bỏ bớt dữ liệu",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.06330",
+      "summary_vi": "Nghiên cứu giới thiệu cơ chế Level of Detail (LoD) Attention nhằm thay thế cơ chế Attention thưa truyền thống. Thay vì bỏ qua các key ít quan trọng, LoD biểu diễn chúng ở độ phân giải thấp hơn mà không cần huấn luyện lại mô hình, giúp duy trì tính chính xác cao hơn.",
+      "why_it_matters": "Cung cấp giải pháp tối ưu chi phí tính toán cơ chế Attention mà không làm ảnh hưởng nặng tới chất lượng dự đoán của mô hình ngôn ngữ lớn."
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "title_vi": "SWO: Tối ưu hóa quy trình làm việc có cấu trúc cho các đại lý AI tự cải thiện",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "summary_vi": "Các tác giả đưa ra khung SWO giúp tự động hóa quá trình phát hiện lỗi và tối ưu quy trình làm việc phức tạp của đại lý AI. Khung làm việc này giúp giảm bớt sự can thiệp thủ công của con người khi điều chỉnh prompt, công cụ và logic điều hướng.",
+      "why_it_matters": "Rất hữu ích cho sinh viên định hướng xây dựng các hệ thống AI Agent phức tạp có khả năng tự sửa lỗi và tối ưu hiệu suất tự động."
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "title_vi": "Nhà khoa học trưởng của OpenAI: \"Chúng ta phải thiết lập một điểm dừng\"",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "summary_vi": "Jakub Pachocki, nhà khoa học trưởng của OpenAI, bày tỏ sự lo ngại ngày càng tăng về cuộc đua vũ trang công nghệ AI không kiểm soát. Ông nhấn mạnh tầm quan trọng của việc thiết lập ngưỡng an toàn và quy chuẩn rõ ràng để ngăn chặn các rủi ro tiềm ẩn đối với nhân loại.",
+      "why_it_matters": "Nhắc nhở sinh viên AI về khía cạnh đạo đức, an toàn và tầm quan trọng của quản trị rủi ro khi phát triển các mô hình trí tuệ nhân tạo mạnh mẽ."
+    },
+    {
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "title_vi": "Cohere cập nhật mô hình chuyển âm thanh thành văn bản mã nguồn mở và ra mắt phiên bản Nano",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary_vi": "Cohere vừa cập nhật mô hình chuyển đổi giọng nói thành văn bản mã nguồn mở, đồng thời ra mắt phiên bản Nano nhỏ gọn hơn. Mô hình tích hợp chế độ làm sạch lời thoại, rất thích hợp cho các ứng dụng ghi âm và nhập liệu bằng giọng nói.",
+      "why_it_matters": "Mang lại công cụ mã nguồn mở nhỏ gọn và hiệu quả cho các bài toán xử lý âm thanh (Speech-to-Text) trên thiết bị phần cứng hạn chế."
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "title_vi": "Instinct và DoorDash hợp tác triển khai giao hàng tự động hóa bằng đại lý AI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary_vi": "Sự hợp tác giữa Instinct và DoorDash nhằm đưa các đại lý AI vào quy trình tự động đặt và giao thực phẩm cho khách hàng. Bước đi này đánh dấu sự thâm nhập trực tiếp của công nghệ AI Agent vào các dịch vụ đời sống thường nhật.",
+      "why_it_matters": "Cho thấy xu hướng tích hợp AI Agent vào các nền tảng dịch vụ quy mô lớn trong thế giới thực."
+    },
+    {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "title_vi": "Startup lập trình AI Anything đóng cửa ứng dụng chỉ sau một năm đạt định giá 100 triệu USD",
+      "title_vi": "Startup vibe-coding Anything đóng cửa ứng dụng xây dựng app bằng AI sau một năm đạt định giá 100 triệu USD",
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "summary_vi": "Startup hỗ trợ lập trình ứng dụng bằng AI Anything vừa thông báo ngừng hoạt động công cụ xây dựng ứng dụng của mình chỉ một năm sau khi đạt định giá 100 triệu USD. Công ty khuyến nghị người dùng hiện tại chuyển sang sử dụng dịch vụ của đối thủ Replit. Quyết định này phản ánh mức độ cạnh tranh gay gắt và thách thức duy trì mô hình kinh doanh trong mảng AI coding.",
-      "why_it_matters": "Trường hợp này giúp sinh viên thấy rõ rủi ro kinh doanh và sự cạnh tranh khốc liệt trong hệ sinh thái ứng dụng AI hiện nay."
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "title_vi": "OpenAI và Anthropic khẳng định lỗ hổng mật mã mới chưa gây nguy hiểm tức thì",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary_vi": "OpenAI và Anthropic đã phát hành một tuyên bố chung nhằm xoa dịu những lo ngại sau các nghiên cứu mới về lỗ hổng mật mã khiến nhiều cơ quan an ninh báo động. Hai gã khổng lồ AI khẳng định những rủi ro này chưa tạo ra mối đe dọa trực tiếp đến độ an toàn của hệ thống. Tuyên bố thể hiện sự hợp tác hiếm hoi giữa hai đối thủ lớn trong lĩnh vực an toàn AI.",
-      "why_it_matters": "Sinh viên AI và An toàn thông tin có thể thấy tầm quan trọng của việc kết hợp an ninh mật mã học vào phát triển mô hình AI."
-    },
-    {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "title_vi": "CEO Pangram thừa nhận công cụ phát hiện văn bản AI không thể hoàn toàn chính xác",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "summary_vi": "Max Spero, CEO của startup Pangram, cảnh báo rằng không nên xem các công cụ phát hiện AI của hãng là chính xác tuyệt đối. Ông thừa nhận các giải pháp nhận diện văn bản do AI tạo ra vẫn có tỷ lệ sai số đáng kể và cần được tiếp cận một cách cẩn trọng. Tuyên bố phản ánh thực tế về độ tin cậy hạn chế của công nghệ kiểm tra nội dung AI hiện nay.",
-      "why_it_matters": "Nhắc nhở sinh viên ngành AI/Data Science hiểu đúng giới hạn kỹ thuật của các mô hình phân loại để tránh tin tưởng mù quáng vào kết quả kiểm định."
-    },
-    {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "title_vi": "Tidal nỗ lực thanh lọc nhạc rác do AI tạo ra khỏi nền tảng",
-      "source": "Wired AI",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "summary_vi": "Nền tảng phát âm nhạc trực tuyến Tidal chuẩn bị xóa bỏ khoảng 29 triệu bài hát được tạo tự động bởi AI và cấm mọi lượt tải lên tương tự trong tương lai. Động thái này hướng tới việc bảo vệ bản quyền nghệ sĩ và cải thiện trải nghiệm nghe nhạc của người dùng. Đây là hành động quyết liệt cho thấy sự đẩy lùi nội dung AI chất lượng kém trên các nền tảng sáng tạo.",
-      "why_it_matters": "Giúp sinh viên hiểu rõ bài toán xử lý rác dữ liệu và ranh giới đạo đức khi ứng dụng Generative AI trong ngành công nghiệp giải trí."
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "title_vi": "Bộ trưởng Tư pháp Mỹ Todd Blanche nhận định Nvidia không vi phạm pháp luật",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "summary_vi": "Bộ trưởng Tư pháp Mỹ Todd Blanche đã xuất hiện trên các chương trình truyền hình để công khai lên tiếng bảo vệ tập đoàn Nvidia trước các nghi vấn pháp lý. Ông khẳng định cơ quan chức năng chưa tìm thấy bằng chứng cho thấy công ty chip AI này phạm tội. Tuyên bố này giúp giải tỏa phần nào áp lực pháp lý lên doanh nghiệp cung cấp hạ tầng AI lớn nhất thế giới.",
-      "why_it_matters": "Giúp sinh viên nắm bắt được sự tương tác giữa chính sách pháp lý chính phủ và các doanh nghiệp phần cứng AI cốt lõi."
-    },
-    {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "title_vi": "Chương trình SNL giễu nhại phiên điều trần Thượng viện của CEO Nvidia Jensen Huang",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "summary_vi": "Chương trình hài kịch Saturday Night Live đã phát sóng vở kịch ngắn châm biếm phiên điều trần gay gắt của CEO Nvidia Jensen Huang trước Thượng viện Mỹ. Phân đoạn này khắc họa sự chất vấn dữ dội từ cả hai đảng đối với vị thế độc quyền chip AI của Nvidia. Sự kiện phản ánh tầm ảnh hưởng lớn của ngành công nghiệp vi chip đến văn hóa đại chúng.",
-      "why_it_matters": "Cho sinh viên thấy vị thế độc tôn của hạ tầng phần cứng AI đang trở thành chủ đề nóng hổi trong cả chính trị lẫn truyền thông đại chúng."
+      "summary_vi": "Startup Anything từng đạt định giá 100 triệu USD đã chính thức thông báo dừng hoạt động công cụ tạo ứng dụng bằng AI. Công ty khuyên người dùng chuyển sang sử dụng các nền tảng đối thủ như Replit.",
+      "why_it_matters": "Minh họa sự cạnh tranh khốc liệt và biến động của thị trường công cụ hỗ trợ lập trình bằng AI (AI app builders)."
     }
   ]
 }
