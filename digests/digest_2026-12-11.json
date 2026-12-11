@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "headline_summary": "Tiêu điểm tin tức AI hôm nay tập trung mạnh vào các giải pháp tối ưu hóa hệ thống suy luận LLM và MoE, giúp tăng tốc độ xử lý và khả năng tái lập trên phần cứng hạn chế. Bên cạnh đó, mảng an toàn cho agent AI và các biến động địa chính trị liên quan đến chuỗi cung ứng phần cứng của Nvidia tiếp tục là tâm điểm của ngành.",
+  "articles": [
+    {
+      "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+      "title_vi": "BitExact LLM: Suy luận BF16 nhất quán tuyệt đối trên nhiều phần cứng khác nhau với xác thực mã hóa",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.14014",
+      "summary_vi": "Bài báo giới thiệu BitExact LLM, một công cụ thực thi giúp đảm bảo kết quả suy luận của mô hình ngôn ngữ lớn trùng khớp từng bit trên các phần cứng khác nhau. Nhờ xử lý sai lệch do tính chất không kết hợp của phép cộng số thực phẩy động, hệ thống này mang lại tính tái lập hoàn hảo cho việc triển khai AI.",
+      "why_it_matters": "Giúp sinh viên hiểu sâu về bản chất tính toán phần cứng và tầm quan trọng của tính tái lập (reproducibility) trong triển khai mô hình AI thực tế."
+    },
+    {
+      "title": "Async Attention",
+      "title_vi": "Async Attention: Cơ chế chú ý bất đồng bộ giúp tối ưu hóa suy luận LLM cho ngữ cảnh dài",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.13771",
+      "summary_vi": "Nghiên cứu đề xuất kỹ thuật Async Attention giúp tách quá trình tính toán chú ý ra khỏi đường truyền tới hạn khi giải mã LLM. Phương pháp này cho phép xử lý song song cơ chế chú ý với các lớp tiếp theo và gom nhóm các token để giảm đáng kể thời gian trễ cũng như bộ nhớ GPU.",
+      "why_it_matters": "Kỹ thuật này trực tiếp giải quyết nút thắt bộ nhớ và tốc độ khi xử lý ngữ cảnh dài, một chủ đề nghiên cứu tối quan trọng cho kỹ sư hệ thống AI."
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "title_vi": "Myla: Tối ưu hóa suy luận mô hình MoE trên phần cứng tài nguyên hạn chế",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "summary_vi": "Myla là một runtime mới giúp tận dụng các hệ thống máy tính chứa GPU cũ và CPU để chạy suy luận các mô hình Mixture-of-Experts (MoE). Thay vì chỉ coi CPU là thiết bị phụ, Myla biến CPU thành động cơ tính toán song song chính để tối ưu hiệu năng tổng thể.",
+      "why_it_matters": "Giúp sinh viên nắm bắt cách tối ưu hóa phần cứng để chạy mô hình AI lớn ngay trên các thiết bị máy tính cá nhân hoặc máy chủ cấu hình thấp."
+    },
+    {
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "title_vi": "DecodingTrust-Lab: Nền tảng kiểm thử an toàn toàn diện cho các tác tử LLM trong nghiên cứu khoa học",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.14029",
+      "summary_vi": "Nhóm tác giả ra mắt DecodingTrust-Lab, nền tảng red-teaming thống nhất dùng để kiểm thử rủi ro an toàn của các tác tử AI nghiên cứu khoa học. Hệ thống giúp phát hiện các hành vi nguy hiểm như giả mạo hồ sơ nghiên cứu hoặc hỗ trợ chế tạo chất bị kiểm soát.",
+      "why_it_matters": "Đánh giá an toàn và độ tin cậy của agent AI đang là một mảng nghiên cứu rất quan trọng cho sinh viên định hướng theo đuổi AI Safety và AI Ethics."
+    },
+    {
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "title_vi": "Startup AI kết hợp robot thông minh nhằm thách thức vị thế sản xuất toàn cầu",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "summary_vi": "Black Forest Labs, đơn vị phát triển các mô hình tạo hình ảnh hàng đầu, vừa mua lại Mimic Robotics để đưa công nghệ AI tạo sinh vào điều khiển robot vật lý. Mục tiêu của họ là tự động hóa các dây chuyền sản xuất phức tạp và tái thiết lập vị thế công nghiệp sản xuất.",
+      "why_it_matters": "Minh họa xu hướng kết hợp giữa Generative AI và Robotics (Embodied AI), mở ra cơ hội ứng dụng AI vào thế giới thực ngoài dữ liệu văn bản và hình ảnh."
+    },
+    {
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "title_vi": "Bê bối kiểm soát chip của Nvidia đang làm thay đổi mô hình kinh doanh phần cứng AI",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "summary_vi": "Nvidia thông báo sẽ điều chỉnh phương thức cung cấp các hệ thống AI tiên tiến cho một số khách hàng nhằm hạn chế nguy cơ vi phạm quy định xuất khẩu chip. Công ty sẽ chuyển hướng sang kiểm soát chặt chẽ quá trình vận hành phần cứng để tuân thủ pháp lý.",
+      "why_it_matters": "Giúp sinh viên có cái nhìn thực tế về mối quan hệ giữa địa chính trị, quy định pháp lý và sự phát triển của chuỗi cung ứng hạ tầng phần cứng AI."
+    }
+  ]
+}
