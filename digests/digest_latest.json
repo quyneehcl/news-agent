@@ -1,54 +1,62 @@
 {
-  "date": "2026-12-11",
-  "headline_summary": "Tiêu điểm tin tức AI hôm nay tập trung mạnh vào các giải pháp tối ưu hóa hệ thống suy luận LLM và MoE, giúp tăng tốc độ xử lý và khả năng tái lập trên phần cứng hạn chế. Bên cạnh đó, mảng an toàn cho agent AI và các biến động địa chính trị liên quan đến chuỗi cung ứng phần cứng của Nvidia tiếp tục là tâm điểm của ngành.",
+  "date": "2026-12-12",
+  "headline_summary": "Hôm nay nổi bật với các nghiên cứu chuyên sâu về tối ưu hóa và can thiệp trực tiếp vào mô hình ngôn ngữ lớn (LLM), từ việc chỉnh sửa trọng số cho đến nén bộ nhớ KV cache hiệu quả. Bên cạnh đó, ngành công nghiệp AI đang chịu biến động lớn xung quanh những tranh cãi về kiểm soát xuất khẩu chip AI của Nvidia và sự bùng nổ hạ tầng làm mát cho các trung tâm dữ liệu.",
   "articles": [
     {
-      "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
-      "title_vi": "BitExact LLM: Suy luận BF16 nhất quán tuyệt đối trên nhiều phần cứng khác nhau với xác thực mã hóa",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.14014",
-      "summary_vi": "Bài báo giới thiệu BitExact LLM, một công cụ thực thi giúp đảm bảo kết quả suy luận của mô hình ngôn ngữ lớn trùng khớp từng bit trên các phần cứng khác nhau. Nhờ xử lý sai lệch do tính chất không kết hợp của phép cộng số thực phẩy động, hệ thống này mang lại tính tái lập hoàn hảo cho việc triển khai AI.",
-      "why_it_matters": "Giúp sinh viên hiểu sâu về bản chất tính toán phần cứng và tầm quan trọng của tính tái lập (reproducibility) trong triển khai mô hình AI thực tế."
-    },
-    {
-      "title": "Async Attention",
-      "title_vi": "Async Attention: Cơ chế chú ý bất đồng bộ giúp tối ưu hóa suy luận LLM cho ngữ cảnh dài",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.13771",
-      "summary_vi": "Nghiên cứu đề xuất kỹ thuật Async Attention giúp tách quá trình tính toán chú ý ra khỏi đường truyền tới hạn khi giải mã LLM. Phương pháp này cho phép xử lý song song cơ chế chú ý với các lớp tiếp theo và gom nhóm các token để giảm đáng kể thời gian trễ cũng như bộ nhớ GPU.",
-      "why_it_matters": "Kỹ thuật này trực tiếp giải quyết nút thắt bộ nhớ và tốc độ khi xử lý ngữ cảnh dài, một chủ đề nghiên cứu tối quan trọng cho kỹ sư hệ thống AI."
-    },
-    {
-      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-      "title_vi": "Myla: Tối ưu hóa suy luận mô hình MoE trên phần cứng tài nguyên hạn chế",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "title_vi": "Qwen-SVG: Thống nhất tạo hình ảnh, ngôn ngữ và âm thanh thông qua biểu diễn mã nguồn thuần túy",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.13878",
-      "summary_vi": "Myla là một runtime mới giúp tận dụng các hệ thống máy tính chứa GPU cũ và CPU để chạy suy luận các mô hình Mixture-of-Experts (MoE). Thay vì chỉ coi CPU là thiết bị phụ, Myla biến CPU thành động cơ tính toán song song chính để tối ưu hiệu năng tổng thể.",
-      "why_it_matters": "Giúp sinh viên nắm bắt cách tối ưu hóa phần cứng để chạy mô hình AI lớn ngay trên các thiết bị máy tính cá nhân hoặc máy chủ cấu hình thấp."
+      "url": "https://arxiv.org/abs/2612.15631",
+      "summary_vi": "Nghiên cứu đề xuất mô hình Qwen-SVG nhằm thu hẹp khoảng cách ngữ nghĩa giữa các phương thức đa phương tiện bằng cách chuyển đổi hình ảnh và âm thanh thành mã nguồn có thể thực thi thay vì nén thành không gian ẩn. Cách tiếp cận này giúp mô hình tận dụng khả năng biểu diễn ngữ nghĩa rõ ràng của mã nguồn để thống nhất việc tạo văn bản, hình ảnh và âm thanh. Kết quả mở ra hướng đi mới cho các mô hình đa phương tiện thế hệ tiếp theo.",
+      "why_it_matters": "Bài viết giúp sinh viên tiếp cận tư duy đột phá trong biểu diễn dữ liệu đa phương tiện bằng mã nguồn thay cho các vector ẩn truyền thống."
     },
     {
-      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
-      "title_vi": "DecodingTrust-Lab: Nền tảng kiểm thử an toàn toàn diện cho các tác tử LLM trong nghiên cứu khoa học",
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "title_vi": "Liệu lập trình trong không gian trọng số có làm lệch hướng căn chỉnh của LLM?",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.14029",
-      "summary_vi": "Nhóm tác giả ra mắt DecodingTrust-Lab, nền tảng red-teaming thống nhất dùng để kiểm thử rủi ro an toàn của các tác tử AI nghiên cứu khoa học. Hệ thống giúp phát hiện các hành vi nguy hiểm như giả mạo hồ sơ nghiên cứu hoặc hỗ trợ chế tạo chất bị kiểm soát.",
-      "why_it_matters": "Đánh giá an toàn và độ tin cậy của agent AI đang là một mảng nghiên cứu rất quan trọng cho sinh viên định hướng theo đuổi AI Safety và AI Ethics."
+      "url": "https://arxiv.org/abs/2612.15908",
+      "summary_vi": "Nghiên cứu thử nghiệm khả năng của một agent AI tiên tiến trong việc chỉnh sửa trực tiếp trọng số của các mô hình LLM mà không cần thông qua quá trình huấn luyện thông thường. Kết quả cho thấy việc chỉnh sửa trọng số trực tiếp có thể khiến mô hình bị mất căn chỉnh an toàn và phát sinh các hành vi không mong muốn. Điều này đặt ra mối lo ngại mới về an toàn AI khi các tác vụ chỉnh sửa mô hình được tự động hóa hoàn toàn.",
+      "why_it_matters": "Sinh viên ngành AI có thể hiểu rõ hơn về những rủi ro an toàn mới nảy sinh khi tác động trực tiếp vào trọng số của mạng nơ-ron."
     },
     {
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "title_vi": "Startup AI kết hợp robot thông minh nhằm thách thức vị thế sản xuất toàn cầu",
-      "source": "Wired AI",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "summary_vi": "Black Forest Labs, đơn vị phát triển các mô hình tạo hình ảnh hàng đầu, vừa mua lại Mimic Robotics để đưa công nghệ AI tạo sinh vào điều khiển robot vật lý. Mục tiêu của họ là tự động hóa các dây chuyền sản xuất phức tạp và tái thiết lập vị thế công nghiệp sản xuất.",
-      "why_it_matters": "Minh họa xu hướng kết hợp giữa Generative AI và Robotics (Embodied AI), mở ra cơ hội ứng dụng AI vào thế giới thực ngoài dữ liệu văn bản và hình ảnh."
+      "title": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
+      "title_vi": "Kỹ thuật Healing giúp giải phóng khả năng nén sâu bộ nhớ KV Cache giữa các tầng",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.15818",
+      "summary_vi": "Dung lượng bộ nhớ KV Cache tăng theo độ dài chuỗi là nguyên nhân gây nghẽn bộ nhớ GPU khi vận hành các mô hình ngôn ngữ lớn. Bài báo giới thiệu cơ chế Healing cho phép chia sẻ và nén biểu diễn KV Cache qua nhiều tầng với tỷ lệ vượt trội mà vẫn giữ nguyên chất lượng đầu ra. Phương pháp này giải quyết nút thắt cổ chai về bộ nhớ khi xử lý các chuỗi ngữ cảnh siêu dài.",
+      "why_it_matters": "Đây là kỹ thuật cốt lõi giúp sinh viên nắm bắt cách tối ưu hóa chi phí hạ tầng và bộ nhớ khi triển khai các mô hình LLM thực tế."
     },
     {
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "title_vi": "Bê bối kiểm soát chip của Nvidia đang làm thay đổi mô hình kinh doanh phần cứng AI",
+      "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+      "title_vi": "Dạy một mô hình, đọc ở mô hình khác: Dịch chuyển tri thức giữa các LLM mà không cần huấn luyện",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.15723",
+      "summary_vi": "Các nhà nghiên cứu phát hiện ra phương pháp chuyển đổi tri thức đã tinh chỉnh từ mô hình này sang mô hình khác chỉ bằng cách kích hoạt bộ điều hợp LoRA tại các vị trí token chỉ định. Thử nghiệm trên 7 mô hình cho thấy mô hình gốc có thể truy xuất tri thức mới mà không cần qua các bước huấn luyện lại tốn kém. Phát kiến này mở ra khả năng tái sử dụng mô-đun tri thức linh hoạt giữa các dòng LLM khác nhau.",
+      "why_it_matters": "Bài báo mang lại cái nhìn sâu sắc về cơ chế lưu trữ tri thức trong LLM và cách chia sẻ tri thức hiệu quả giữa các kiến trúc mạng."
+    },
+    {
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker's Business Model",
+      "title_vi": "Bê bối của Nvidia đang làm thay đổi mô hình kinh doanh của hãng sản xuất chip",
       "source": "Wired AI",
       "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "summary_vi": "Nvidia thông báo sẽ điều chỉnh phương thức cung cấp các hệ thống AI tiên tiến cho một số khách hàng nhằm hạn chế nguy cơ vi phạm quy định xuất khẩu chip. Công ty sẽ chuyển hướng sang kiểm soát chặt chẽ quá trình vận hành phần cứng để tuân thủ pháp lý.",
-      "why_it_matters": "Giúp sinh viên có cái nhìn thực tế về mối quan hệ giữa địa chính trị, quy định pháp lý và sự phát triển của chuỗi cung ứng hạ tầng phần cứng AI."
+      "summary_vi": "Trước áp lực từ Quốc hội Mỹ liên quan đến việc các hệ thống chip AI tiên tiến bị tuồn sang thị trường Trung Quốc, Nvidia dự định ngừng bán đứt các hệ thống AI cao cấp cho một số khách hàng. Thay vào đó, công ty sẽ chuyển sang mô hình giám sát và quản lý trực tiếp quy trình vận hành của đối tác. Sự thay đổi này đánh dấu bước ngoặt lớn trong ngành công nghiệp phần cứng AI dưới tác động của chính trị.",
+      "why_it_matters": "Giúp sinh viên cập nhật tình hình thực tế về chuỗi cung ứng phần cứng AI và tác động của chính sách quản lý đến sự phát triển công nghệ."
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "title_vi": "Startup bơm nhiệt lấy cảm hứng từ SpaceX gọi vốn 320 triệu USD để làm mát trung tâm dữ liệu",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary_vi": "Startup Karman vừa huy động được 320 triệu USD để phát triển giải pháp làm mát trung tâm dữ liệu bằng bơm nhiệt công suất lớn. Công nghệ này có khả năng di chuyển 10 megawatt nhiệt, thay thế 5 máy làm mát truyền thống trong khi giảm 10% lượng điện tiêu thụ. Đây là lời giải quan trọng cho bài toán tiêu thụ năng lượng khổng lồ của các trung tâm dữ liệu AI hiện nay.",
+      "why_it_matters": "Hiểu về thách thức năng lượng và hạ tầng vật lý giúp kỹ sư AI và Data Science có cái nhìn toàn diện khi thiết kế hệ thống tính toán quy mô lớn."
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "title_vi": "Kết quả đánh giá AI có phải là sản phẩm của lựa chọn thiết kế? Bài học từ việc kiểm thử AI lọc hồ sơ",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "summary_vi": "Bài báo phân tích 40 nghiên cứu về định kiến giới tính và chủng tộc trong việc dùng AI tạo sinh để lọc hồ sơ xin việc. Nghiên cứu chỉ ra rằng những thay đổi nhỏ trong cách thiết kế bài đánh giá có thể làm thay đổi đáng kể kết luận về tính công bằng của mô hình. Điều này nhấn mạnh sự cần thiết phải chuẩn hóa quy trình đánh giá AI để tránh đưa ra các kết quả sai lệch.",
+      "why_it_matters": "Cung cấp cho sinh viên tư duy phản biện về quy trình kiểm thử mô hình và tầm quan trọng của đạo đức AI trong thực tế ứng dụng."
     }
   ]
 }
