@@ -1,62 +1,54 @@
 {
-  "date": "2026-12-13",
-  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào các thách thức an toàn và an ninh mạng AI, từ sự thúc ép pháp lý của các cựu chuyên gia đối với OpenAI và Anthropic đến việc WhatsApp triển khai AI bảo vệ người dùng khỏi lừa đảo. Bên cạnh đó, ngành công nghiệp AI cũng ghi nhận những biến động thương mại như sự sụt giảm doanh thu của OpenAI và các ứng dụng robot giao hàng thế hệ mới.",
+  "date": "2026-12-14",
+  "headline_summary": "Các tin tức AI nổi bật hôm nay tập trung vào sự phát triển của mô hình thế hệ mới với khả năng chỉnh sửa hình ảnh siêu chính xác từ Google, cùng với việc nâng cao nhận thức về an toàn AI từ phía người dùng cuối. Bên cạnh đó, các giải pháp bảo mật chống tấn công mạng AI và các thay đổi trong chuỗi cung ứng gán nhãn dữ liệu cũng cho thấy sự chuyển dịch quan trọng của toàn ngành hướng tới sự an toàn và minh bạch.",
   "articles": [
     {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "title_vi": "Apple có thể ra mắt kính thông minh và hàng loạt mẫu iPhone mới vào năm 2027",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary_vi": "Apple đang chuẩn bị kỷ niệm 20 năm ra mắt iPhone bằng việc tung ra dải sản phẩm mới đa dạng bao gồm cả kính thông minh tích hợp AI. Điều này thể hiện tham vọng kết hợp phần cứng thông minh với hệ sinh thái AI hiện có. Chiến lược này hứa hẹn mở ra nhiều ứng dụng mới cho các mô hình AI xử lý trực tiếp trên thiết bị.",
+      "why_it_matters": "Giúp sinh viên nắm bắt xu hướng đưa các mô hình AI lên thiết bị đeo thông minh (Edge AI) trong tương lai gần."
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "title_vi": "Nhu cầu lớn nhất của người dùng Claude là an toàn AI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary_vi": "Anthropic đã tiến hành khảo sát gần 500.000 người dùng Claude và Claude Code về tác động của AI tới cuộc sống và mong muốn của họ. Kết quả cho thấy an toàn AI là yêu cầu hàng đầu mà người dùng hướng tới công ty phát triển. Điều này phản ánh mối lo ngại ngày càng tăng về tính tin cậy và rủi ro của các mô hình ngôn ngữ lớn.",
+      "why_it_matters": "Cho thấy an toàn AI và căn chỉnh mô hình (AI alignment) đang trở thành yêu cầu kỹ năng và bài toán thực tế hàng đầu."
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "title_vi": "Đằng sau những video AI rác chủ đề Viking đang lan truyền trên mạng",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary_vi": "Các video AI tạo ra hình ảnh Viking đang xuất hiện tràn lan trên các nền tảng mạng xã hội với mục đích ẩn đằng sau. Nghiên cứu chỉ ra các nội dung này liên quan đến những phong trào chính trị cực đoan sử dụng hình ảnh biểu tượng. Việc phát tán nội dung AI kém chất lượng tạo ra thách thức lớn trong việc kiểm duyệt và phát hiện tin giả.",
+      "why_it_matters": "Giúp sinh viên hiểu rõ tầm quan trọng của việc phát hiện nội dung do AI tạo ra và trách nhiệm đạo đức khi xử lý dữ liệu truyền thông."
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "title_vi": "Nghiên cứu phát hiện các trò chơi như Tetris có thể ngăn chặn tấn công mạng bằng AI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary_vi": "Các nhà nghiên cứu đã phát hiện ra một phương pháp độc đáo sử dụng cơ chế của các trò chơi điện tử như Tetris để làm gián đoạn tấn công mạng. Phương pháp này tạo ra các nhiễu loạn hiệu quả chống lại các mối đe dọa an ninh mạng được vận hành bởi AI. Đây là bước tiến mới trong việc phòng thủ trước các cuộc tấn công tự động hóa phức tạp.",
+      "why_it_matters": "Mở ra góc nhìn sáng tạo về việc ứng dụng lý thuyết trò chơi và nhiễu loạn dữ liệu trong an toàn bảo mật hệ thống AI."
+    },
+    {
       "title": "Google may have paused its work with data labeling startup Mercor",
-      "title_vi": "Google được cho là đã tạm dừng hợp tác với công ty gán nhãn dữ liệu Mercor",
+      "title_vi": "Google có thể đã tạm dừng hợp tác với startup gán nhãn dữ liệu Mercor",
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary_vi": "Google có thể đã tạm ngưng hợp tác với Mercor, một công ty khởi nghiệp chuyên cung cấp dịch vụ gán nhãn dữ liệu phục vụ huấn luyện AI. Quyết định này diễn ra trong bối cảnh xuất hiện nhiều mối quan ngại xung quanh các hoạt động kinh doanh của Mercor. Việc gián đoạn nguồn cung cấp dữ liệu gán nhãn có thể ảnh hưởng ngắn hạn đến quy trình tinh chỉnh các mô hình của Google.",
-      "why_it_matters": "Dữ liệu gán nhãn chất lượng cao là xương sống của mô hình học máy, và vụ việc giúp sinh viên hiểu rõ tầm quan trọng của tính pháp lý và quản trị chuỗi cung ứng dữ liệu."
+      "summary_vi": "Google vừa tạm dừng hoạt động hợp tác với Mercor, một công ty khởi nghiệp chuyên cung cấp dịch vụ gán nhãn dữ liệu AI. Quyết định này diễn ra trong bối cảnh các quy trình thu thập và xử lý dữ liệu huấn luyện AI đang bị kiểm soát nghiêm ngặt. Sự thay đổi này phản ảnh sự biến động trong chuỗi cung ứng dữ liệu chất lượng cao của các tập đoàn công nghệ.",
+      "why_it_matters": "Nhắc nhở sinh viên về vai trò cốt lõi và tầm quan trọng của tính minh bạch, pháp lý trong khâu chuẩn bị dữ liệu cho mô hình AI."
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "title_vi": "Cựu nhân viên an toàn của OpenAI và Anthropic kêu gọi các nhà lập pháp kiểm soát công ty cũ",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "summary_vi": "Một nhóm cựu chuyên gia an toàn từ OpenAI và Anthropic đang thúc đẩy ban hành luật pháp để làm chậm tốc độ phát triển AI tiên tiến. Họ bày tỏ lo ngại rằng áp lực cạnh tranh gay gắt giữa các phòng thí nghiệm đang làm suy giảm các nỗ lực đảm bảo an toàn AI. Hành động này phản ánh làn sóng phản đối từ chính những người trong ngành đối với sự phát triển AI thiếu kiểm soát.",
-      "why_it_matters": "Bài viết cung cấp cái nhìn thực tế cho sinh viên về tầm quan trọng của đạo đức AI và sự giằng co giữa tốc độ thương mại hóa với nguyên tắc an toàn mô hình."
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "title_vi": "OpenAI được cho là đang trải qua sự sụt giảm doanh thu đáng kể",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "summary_vi": "Báo cáo mới cho thấy OpenAI đã không đạt hầu hết các mục tiêu doanh thu đề ra trong tháng 11. Sự sụt giảm này gây bất ngờ trong bối cảnh công ty đang đầu tư khổng lồ vào hạ tầng tính toán và phát triển mô hình mới. Điều này cho thấy thách thức tài chính ngày càng lớn trong việc duy trì vận hành các mô hình ngôn ngữ lớn.",
-      "why_it_matters": "Sinh viên Data Science có thể thấy rõ bài toán chi phí vận hành mô hình lớn (LLM) và thách thức trong việc tìm kiếm mô hình kinh doanh bền vững cho các ứng dụng AI."
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "title_vi": "Dự án mới của nhà đồng sáng lập Zoox là robot giao hàng có khả năng biến hình",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "summary_vi": "Hyprlabs, công ty khởi nghiệp do nhà đồng sáng lập Zoox Tim Kentley-Klay thành lập, vừa giới thiệu mẫu robot giao hàng có thể thay đổi hình dạng. Công ty cam kết xây dựng một mô hình kinh doanh giúp loại bỏ hoàn toàn phí giao hàng cho khách hàng. Dự án kết hợp công nghệ tự hành tiên tiến với thiết kế phần cứng linh hoạt nhằm tối ưu hóa logistics đô thị.",
-      "why_it_matters": "Tin tức này mở ra hướng đi kết hợp giữa thị giác máy tính, điều khiển tự hành và thiết kế phần cứng thông minh cho sinh viên quan tâm đến AI trong lĩnh vực robotics."
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "title_vi": "SpaceX đang xây bức tường cao gần 20 mét quanh trung tâm dữ liệu để giảm tiếng ồn",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "summary_vi": "SpaceX đang tiến hành xây dựng một bức tường cao 64 foot bao quanh trung tâm dữ liệu Colossus của mình nhằm giải quyết các khiếu nại về tiếng ồn từ người dân xung quanh. Trung tâm dữ liệu này phục vụ các tác vụ tính toán hiệu năng cao và đã trở thành tâm điểm của nhiều vụ kiện tụng. Nỗ lực này phản ánh những tác động môi trường ngoài dự kiến của việc mở rộng hạ tầng AI.",
-      "why_it_matters": "Sinh viên ngành Data Science cần chú ý tới khía cạnh hạ tầng vật lý và tác động môi trường, xã hội thực tế khi triển khai các cụm máy chủ AI quy mô lớn."
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "title_vi": "Rủi ro an ninh AI tạo ra 'cửa sổ nguy hiểm' ngày càng hẹp dần",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "title_vi": "Trải nghiệm Google Nano Banana 3: Kỷ nguyên chỉnh sửa ảnh bằng AI chính thức bắt đầu",
       "source": "Wired AI",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "summary_vi": "Cựu giám đốc CISA Jen Easterly chia sẻ góc nhìn về các cuộc tấn công mạng, sự cố gián đoạn và mối đe dọa an ninh do AI gây ra trong thời đại mới. Bà cảnh báo rằng khoảng thời gian để thiết lập các cơ chế phòng thủ hiệu quả trước các nguy cơ AI bị lạm dụng đang ngắn lại nhanh chóng. Các giải pháp mã hóa và tiêu chuẩn an ninh mạng cần được nâng cấp khẩn cấp.",
-      "why_it_matters": "Bài viết giúp sinh viên hiểu tầm quan trọng của việc kết hợp kiến thức AI với An ninh mạng (Cybersecurity) để phát triển các hệ thống AI an toàn bảo mật."
-    },
-    {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "title_vi": "WhatsApp ra mắt công cụ cảnh báo lừa đảo ứng dụng AI trực tiếp trên thiết bị",
-      "source": "Wired AI",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "summary_vi": "WhatsApp vừa phát hành tính năng mới sử dụng công nghệ AI chạy trực tiếp trên thiết bị (On-device AI) để phát hiện các hành vi lừa đảo tiềm ẩn. Hệ thống sẽ tự động tạm dừng các cuộc trò chuyện nghi vấn và đưa ra cảnh báo nhằm bảo vệ người dùng. Việc xử lý dữ liệu ngay trên máy giúp đảm bảo tính riêng tư mà vẫn đạt hiệu quả ngăn chặn lừa đảo.",
-      "why_it_matters": "Đây là ví dụ thực tế tuyệt vời cho sinh viên về việc triển khai Edge AI/On-device AI để giải quyết bài toán bảo mật và riêng tư dữ liệu người dùng."
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "summary_vi": "Mô hình xử lý hình ảnh mới Nano Banana 3 của Google cho phép điều chỉnh ánh sáng, tách lớp và chỉnh sửa văn bản với độ chính xác cực cao. Công cụ này làm mờ ranh giới giữa ảnh thực và ảnh can thiệp kỹ thuật số, mở ra kỷ nguyên mới cho sáng tạo nội dung. Tuy nhiên, khả năng chỉnh sửa tinh vi này cũng đặt ra thách thức lớn về tính xác thực của dữ liệu thị giác.",
+      "why_it_matters": "Cung cấp góc nhìn thực tế về sự phát triển vượt bậc của các mô hình Generative AI trong việc can thiệp và xử lý dữ liệu hình ảnh."
     }
   ]
 }
