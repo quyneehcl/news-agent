@@ -1,54 +1,62 @@
 {
-  "date": "2026-12-14",
-  "headline_summary": "Các tin tức AI nổi bật hôm nay tập trung vào sự phát triển của mô hình thế hệ mới với khả năng chỉnh sửa hình ảnh siêu chính xác từ Google, cùng với việc nâng cao nhận thức về an toàn AI từ phía người dùng cuối. Bên cạnh đó, các giải pháp bảo mật chống tấn công mạng AI và các thay đổi trong chuỗi cung ứng gán nhãn dữ liệu cũng cho thấy sự chuyển dịch quan trọng của toàn ngành hướng tới sự an toàn và minh bạch.",
+  "date": "2026-12-15",
+  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào sự chuyển dịch từ chatbot truyền thống sang các AI Agent chủ động, bao gồm các công cụ điều khiển máy tính bằng giọng nói và hạ tầng ảo hóa an toàn cho agent thực thi nhiệm vụ. Ở mảng nghiên cứu, các phương pháp tối ưu hóa kiến trúc MoE và hình thức hóa toán học bằng AI tiếp tục đạt nhiều tiến triển quan trọng. Ngoài ra, làn sóng thương mại hóa AI cũng chứng kiến các thương vụ định giá kỷ lục và sự lan rộng của công nghệ bản sao AI trong ngành y tế.",
   "articles": [
     {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "title_vi": "Apple có thể ra mắt kính thông minh và hàng loạt mẫu iPhone mới vào năm 2027",
+      "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+      "title_vi": "OpenAI ra mắt Skydive: Điều khiển máy tính tốc độ cao bằng giọng nói",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary_vi": "Apple đang chuẩn bị kỷ niệm 20 năm ra mắt iPhone bằng việc tung ra dải sản phẩm mới đa dạng bao gồm cả kính thông minh tích hợp AI. Điều này thể hiện tham vọng kết hợp phần cứng thông minh với hệ sinh thái AI hiện có. Chiến lược này hứa hẹn mở ra nhiều ứng dụng mới cho các mô hình AI xử lý trực tiếp trên thiết bị.",
-      "why_it_matters": "Giúp sinh viên nắm bắt xu hướng đưa các mô hình AI lên thiết bị đeo thông minh (Edge AI) trong tương lai gần."
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary_vi": "OpenAI vừa giới thiệu Skydive, một tính năng mới cho phép người dùng điều khiển máy tính trực tiếp bằng cách trò chuyện qua giọng nói với mô hình AI. Công nghệ này giúp tối ưu hóa việc thao tác máy tính nhờ giao tiếp giọng nói thời gian thực và độ phản hồi cao. Đây là bước tiến quan trọng hướng tới trải nghiệm tương tác người - máy hoàn toàn mới mà không cần dùng tay.",
+      "why_it_matters": "Giúp sinh viên hình dung rõ nét về sự chuyển dịch giao diện người dùng sang mô hình Voice-Driven Computer Use và AI Agent tương tác trực tiếp với hệ điều hành."
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "title_vi": "Nhu cầu lớn nhất của người dùng Claude là an toàn AI",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary_vi": "Anthropic đã tiến hành khảo sát gần 500.000 người dùng Claude và Claude Code về tác động của AI tới cuộc sống và mong muốn của họ. Kết quả cho thấy an toàn AI là yêu cầu hàng đầu mà người dùng hướng tới công ty phát triển. Điều này phản ánh mối lo ngại ngày càng tăng về tính tin cậy và rủi ro của các mô hình ngôn ngữ lớn.",
-      "why_it_matters": "Cho thấy an toàn AI và căn chỉnh mô hình (AI alignment) đang trở thành yêu cầu kỹ năng và bài toán thực tế hàng đầu."
-    },
-    {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "title_vi": "Đằng sau những video AI rác chủ đề Viking đang lan truyền trên mạng",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary_vi": "Các video AI tạo ra hình ảnh Viking đang xuất hiện tràn lan trên các nền tảng mạng xã hội với mục đích ẩn đằng sau. Nghiên cứu chỉ ra các nội dung này liên quan đến những phong trào chính trị cực đoan sử dụng hình ảnh biểu tượng. Việc phát tán nội dung AI kém chất lượng tạo ra thách thức lớn trong việc kiểm duyệt và phát hiện tin giả.",
-      "why_it_matters": "Giúp sinh viên hiểu rõ tầm quan trọng của việc phát hiện nội dung do AI tạo ra và trách nhiệm đạo đức khi xử lý dữ liệu truyền thông."
-    },
-    {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "title_vi": "Nghiên cứu phát hiện các trò chơi như Tetris có thể ngăn chặn tấn công mạng bằng AI",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary_vi": "Các nhà nghiên cứu đã phát hiện ra một phương pháp độc đáo sử dụng cơ chế của các trò chơi điện tử như Tetris để làm gián đoạn tấn công mạng. Phương pháp này tạo ra các nhiễu loạn hiệu quả chống lại các mối đe dọa an ninh mạng được vận hành bởi AI. Đây là bước tiến mới trong việc phòng thủ trước các cuộc tấn công tự động hóa phức tạp.",
-      "why_it_matters": "Mở ra góc nhìn sáng tạo về việc ứng dụng lý thuyết trò chơi và nhiễu loạn dữ liệu trong an toàn bảo mật hệ thống AI."
-    },
-    {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "title_vi": "Google có thể đã tạm dừng hợp tác với startup gán nhãn dữ liệu Mercor",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary_vi": "Google vừa tạm dừng hoạt động hợp tác với Mercor, một công ty khởi nghiệp chuyên cung cấp dịch vụ gán nhãn dữ liệu AI. Quyết định này diễn ra trong bối cảnh các quy trình thu thập và xử lý dữ liệu huấn luyện AI đang bị kiểm soát nghiêm ngặt. Sự thay đổi này phản ảnh sự biến động trong chuỗi cung ứng dữ liệu chất lượng cao của các tập đoàn công nghệ.",
-      "why_it_matters": "Nhắc nhở sinh viên về vai trò cốt lõi và tầm quan trọng của tính minh bạch, pháp lý trong khâu chuẩn bị dữ liệu cho mô hình AI."
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "title_vi": "Trải nghiệm Google Nano Banana 3: Kỷ nguyên chỉnh sửa ảnh bằng AI chính thức bắt đầu",
+      "title": "Google Takes on Meta's Muse With Gemini Agent",
+      "title_vi": "Google đối đầu với Muse của Meta bằng agent Gemini thế hệ mới",
       "source": "Wired AI",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "summary_vi": "Mô hình xử lý hình ảnh mới Nano Banana 3 của Google cho phép điều chỉnh ánh sáng, tách lớp và chỉnh sửa văn bản với độ chính xác cực cao. Công cụ này làm mờ ranh giới giữa ảnh thực và ảnh can thiệp kỹ thuật số, mở ra kỷ nguyên mới cho sáng tạo nội dung. Tuy nhiên, khả năng chỉnh sửa tinh vi này cũng đặt ra thách thức lớn về tính xác thực của dữ liệu thị giác.",
-      "why_it_matters": "Cung cấp góc nhìn thực tế về sự phát triển vượt bậc của các mô hình Generative AI trong việc can thiệp và xử lý dữ liệu hình ảnh."
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "summary_vi": "Google đã phát hành công cụ Gemini Agent mới, đánh dấu bước chuyển mình khỏi kỷ nguyên chatbot hỏi-đáp thông thường. Agent mới này duy trì ngữ cảnh trong một luồng hội thoại liên tục và có khả năng chủ động đưa ra gợi ý trước khi người dùng yêu cầu. Bước đi này giúp Google cạnh tranh trực tiếp với các mô hình agent chủ động từ đối thủ Meta.",
+      "why_it_matters": "Sinh viên AI có thể nắm bắt xu hướng phát triển của các mô hình Proactive Agent (Agent chủ động) đang dần thay thế các giao diện hội thoại bị động."
+    },
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "title_vi": "Kiểm toán độ trung thực ngữ nghĩa trong hình thức hóa tự động: Bằng chứng từ việc Anthropic hình thức hóa Định lý cuối cùng của Fermat bằng Lean",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "summary_vi": "Nghiên cứu này đề xuất một quy trình kiểm toán ngữ nghĩa nhằm xác minh các đối tượng toán học trung gian trong dự án hình thức hóa Định lý Fermat của Anthropic. Việc hình thức hóa quy mô lớn không chỉ cần đảm bảo tính đúng đắn của chứng minh mà còn phải đảm bảo các khai báo trung gian diễn đạt chính xác khái niệm toán học gốc. Nhóm tác giả đã đóng băng giao thức sau các bước thử nghiệm ban đầu và áp dụng thành công trên nhiều mô hình kiểm chứng prospective.",
+      "why_it_matters": "Bài báo rất có giá trị cho sinh viên quan tâm đến chứng minh toán học bằng máy (Formal Verification), AI cho toán học và việc đảm bảo tính chính xác tuyệt đối của LLM."
+    },
+    {
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "title_vi": "ToolVisor: Ảo hóa giao diện giúp AI Agent thực thi công cụ dưới dạng thử nghiệm an toàn",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.17637",
+      "summary_vi": "ToolVisor là một khung ảo hóa cho phép các AI Agent thực thi thử nghiệm các lệnh gọi công cụ mà không gây ra tác dụng phụ nguy hiểm cho dịch vụ thật. Thay vì dùng mock tool thiếu trạng thái thực tế, ToolVisor cho phép agent quan sát chính xác kết quả ghi dữ liệu trên môi trường ảo hóa an toàn. Kỹ thuật này giúp tối ưu hóa quá trình huấn luyện và lập kế hoạch cho agent trên các hệ thống thực tế.",
+      "why_it_matters": "Cung cấp giải pháp kỹ thuật thực tiễn cho sinh viên khi xây dựng các AI Agent cần tương tác API hoặc can thiệp hệ thống mà vẫn đảm bảo an toàn dữ liệu."
+    },
+    {
+      "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+      "title_vi": "Khắc phục hiện tượng 'Silent Expert Death' trong các mô hình MoE thưa bằng hàm mất mát phụ tạm thời",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.17604",
+      "summary_vi": "Các mô hình ngôn ngữ Mixture-of-Experts (MoE) dạng thưa thường gặp lỗi 'silent expert death', khi một số nhóm expert ở các tầng dưới ngừng hoạt động dù đường cong loss chung vẫn giảm đều. Để giải quyết, bài báo đề xuất kỹ thuật LLAL, thêm hàm mất mát phụ dự đoán từ tiếp theo tạm thời ở các tầng sớm. Phương pháp này giúp duy trì tín hiệu học tập cho toàn bộ expert và nâng cao hiệu suất tổng thể của mô hình.",
+      "why_it_matters": "Kiến thức chuyên sâu cần thiết cho sinh viên muốn đi sâu vào kiến trúc LLM, đặc biệt là cơ chế điều hướng (routing) và kỹ thuật huấn luyện mô hình MoE quy mô lớn."
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "title_vi": "Perplexity gọi vốn thành công với định giá 35 tỷ USD cùng sự tham gia của Nvidia",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary_vi": "Công cụ tìm kiếm AI Perplexity đã hoàn tất vòng gọi vốn mới, nâng mức định giá công ty lên 35 tỷ USD với sự góp mặt của tập đoàn Nvidia. Sự tăng trưởng bứt phá này đến từ việc chiến lược cung cấp công cụ AI cho khách hàng doanh nghiệp đang mang lại doanh thu cao. Thương vụ này củng cố vị trí dẫn đầu của Perplexity trong phân khúc tìm kiếm thông minh dành cho doanh nghiệp.",
+      "why_it_matters": "Cho sinh viên cái nhìn tổng quan về thị trường kinh doanh AI, mô hình doanh thu enterprise và tầm ảnh hưởng của các ông lớn phần cứng đối với phần mềm AI."
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "title_vi": "Bác sĩ được trả 500 USD mỗi giờ để tạo bản sao AI của chính mình",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary_vi": "Nhiều công ty dược phẩm đang chuyển sang phỏng vấn các bản sao AI (AI clones) của bác sĩ thay vì phỏng vấn trực tiếp nhằm giảm chi phí nghiên cứu thị trường. Các bác sĩ được trả mức phí cao để cung cấp dữ liệu huấn luyện, tạo ra bản sao kỹ thuật số mô phỏng chính xác thói quen kê đơn và quyết định y khoa của họ. Dù giúp tiết kiệm thời gian, mô hình này cũng dấy lên lo ngại về độ tin cậy của dữ liệu thu được.",
+      "why_it_matters": "Giúp sinh viên Data Science thấy được ứng dụng thực tế của AI Persona/Digital Twin trong ngành y tế và bài toán về độ chính xác khi mô phỏng dữ liệu chuyên gia."
     }
   ]
 }
