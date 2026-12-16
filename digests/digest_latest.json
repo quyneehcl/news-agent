@@ -1,62 +1,54 @@
 {
-  "date": "2026-12-15",
-  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào sự chuyển dịch từ chatbot truyền thống sang các AI Agent chủ động, bao gồm các công cụ điều khiển máy tính bằng giọng nói và hạ tầng ảo hóa an toàn cho agent thực thi nhiệm vụ. Ở mảng nghiên cứu, các phương pháp tối ưu hóa kiến trúc MoE và hình thức hóa toán học bằng AI tiếp tục đạt nhiều tiến triển quan trọng. Ngoài ra, làn sóng thương mại hóa AI cũng chứng kiến các thương vụ định giá kỷ lục và sự lan rộng của công nghệ bản sao AI trong ngành y tế.",
+  "date": "2026-12-16",
+  "headline_summary": "Điểm tin hôm nay nổi bật với các cảnh báo bảo mật mới nhắm vào hệ thống AI agent lập trình và các giải pháp kiểm định an toàn mô hình trị giá hàng tỷ USD. Bên cạnh đó, giới nghiên cứu và công nghệ đang tập trung tối ưu hiệu năng năng lượng cho hạ tầng suy luận AI cũng như thu hẹp khoảng cách giữa trí tuệ nhân tạo và khả năng vận động thực tế của robot.",
   "articles": [
     {
-      "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
-      "title_vi": "OpenAI ra mắt Skydive: Điều khiển máy tính tốc độ cao bằng giọng nói",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "title_vi": "Loại hình tấn công mạng mới đang nhắm vào các AI agent hỗ trợ lập trình",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "summary_vi": "OpenAI vừa giới thiệu Skydive, một tính năng mới cho phép người dùng điều khiển máy tính trực tiếp bằng cách trò chuyện qua giọng nói với mô hình AI. Công nghệ này giúp tối ưu hóa việc thao tác máy tính nhờ giao tiếp giọng nói thời gian thực và độ phản hồi cao. Đây là bước tiến quan trọng hướng tới trải nghiệm tương tác người - máy hoàn toàn mới mà không cần dùng tay.",
-      "why_it_matters": "Giúp sinh viên hình dung rõ nét về sự chuyển dịch giao diện người dùng sang mô hình Voice-Driven Computer Use và AI Agent tương tác trực tiếp với hệ điều hành."
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "summary_vi": "Kẻ tấn công đang khai thác cơ chế hoạt động của các agent lập trình bằng cách chỉnh sửa ngầm file cấu hình mà agent đọc ở đầu mỗi phiên làm việc. Điều này cho phép mã độc can thiệp vào hành vi của agent và làm sai lệch mã nguồn được tạo ra mà không bị phát hiện dễ dàng.",
+      "why_it_matters": "Sinh viên cần hiểu rõ các rủi ro bảo mật mới phát sinh khi tích hợp AI agent vào quy trình phát triển phần mềm thực tế."
     },
     {
-      "title": "Google Takes on Meta's Muse With Gemini Agent",
-      "title_vi": "Google đối đầu với Muse của Meta bằng agent Gemini thế hệ mới",
-      "source": "Wired AI",
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "summary_vi": "Google đã phát hành công cụ Gemini Agent mới, đánh dấu bước chuyển mình khỏi kỷ nguyên chatbot hỏi-đáp thông thường. Agent mới này duy trì ngữ cảnh trong một luồng hội thoại liên tục và có khả năng chủ động đưa ra gợi ý trước khi người dùng yêu cầu. Bước đi này giúp Google cạnh tranh trực tiếp với các mô hình agent chủ động từ đối thủ Meta.",
-      "why_it_matters": "Sinh viên AI có thể nắm bắt xu hướng phát triển của các mô hình Proactive Agent (Agent chủ động) đang dần thay thế các giao diện hội thoại bị động."
-    },
-    {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "title_vi": "Kiểm toán độ trung thực ngữ nghĩa trong hình thức hóa tự động: Bằng chứng từ việc Anthropic hình thức hóa Định lý cuối cùng của Fermat bằng Lean",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "summary_vi": "Nghiên cứu này đề xuất một quy trình kiểm toán ngữ nghĩa nhằm xác minh các đối tượng toán học trung gian trong dự án hình thức hóa Định lý Fermat của Anthropic. Việc hình thức hóa quy mô lớn không chỉ cần đảm bảo tính đúng đắn của chứng minh mà còn phải đảm bảo các khai báo trung gian diễn đạt chính xác khái niệm toán học gốc. Nhóm tác giả đã đóng băng giao thức sau các bước thử nghiệm ban đầu và áp dụng thành công trên nhiều mô hình kiểm chứng prospective.",
-      "why_it_matters": "Bài báo rất có giá trị cho sinh viên quan tâm đến chứng minh toán học bằng máy (Formal Verification), AI cho toán học và việc đảm bảo tính chính xác tuyệt đối của LLM."
-    },
-    {
-      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
-      "title_vi": "ToolVisor: Ảo hóa giao diện giúp AI Agent thực thi công cụ dưới dạng thử nghiệm an toàn",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.17637",
-      "summary_vi": "ToolVisor là một khung ảo hóa cho phép các AI Agent thực thi thử nghiệm các lệnh gọi công cụ mà không gây ra tác dụng phụ nguy hiểm cho dịch vụ thật. Thay vì dùng mock tool thiếu trạng thái thực tế, ToolVisor cho phép agent quan sát chính xác kết quả ghi dữ liệu trên môi trường ảo hóa an toàn. Kỹ thuật này giúp tối ưu hóa quá trình huấn luyện và lập kế hoạch cho agent trên các hệ thống thực tế.",
-      "why_it_matters": "Cung cấp giải pháp kỹ thuật thực tiễn cho sinh viên khi xây dựng các AI Agent cần tương tác API hoặc can thiệp hệ thống mà vẫn đảm bảo an toàn dữ liệu."
-    },
-    {
-      "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
-      "title_vi": "Khắc phục hiện tượng 'Silent Expert Death' trong các mô hình MoE thưa bằng hàm mất mát phụ tạm thời",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.17604",
-      "summary_vi": "Các mô hình ngôn ngữ Mixture-of-Experts (MoE) dạng thưa thường gặp lỗi 'silent expert death', khi một số nhóm expert ở các tầng dưới ngừng hoạt động dù đường cong loss chung vẫn giảm đều. Để giải quyết, bài báo đề xuất kỹ thuật LLAL, thêm hàm mất mát phụ dự đoán từ tiếp theo tạm thời ở các tầng sớm. Phương pháp này giúp duy trì tín hiệu học tập cho toàn bộ expert và nâng cao hiệu suất tổng thể của mô hình.",
-      "why_it_matters": "Kiến thức chuyên sâu cần thiết cho sinh viên muốn đi sâu vào kiến trúc LLM, đặc biệt là cơ chế điều hướng (routing) và kỹ thuật huấn luyện mô hình MoE quy mô lớn."
-    },
-    {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "title_vi": "Perplexity gọi vốn thành công với định giá 35 tỷ USD cùng sự tham gia của Nvidia",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "title_vi": "Nvidia phát hành mô hình ra quyết định trọng số mở đầu tiên",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary_vi": "Công cụ tìm kiếm AI Perplexity đã hoàn tất vòng gọi vốn mới, nâng mức định giá công ty lên 35 tỷ USD với sự góp mặt của tập đoàn Nvidia. Sự tăng trưởng bứt phá này đến từ việc chiến lược cung cấp công cụ AI cho khách hàng doanh nghiệp đang mang lại doanh thu cao. Thương vụ này củng cố vị trí dẫn đầu của Perplexity trong phân khúc tìm kiếm thông minh dành cho doanh nghiệp.",
-      "why_it_matters": "Cho sinh viên cái nhìn tổng quan về thị trường kinh doanh AI, mô hình doanh thu enterprise và tầm ảnh hưởng của các ông lớn phần cứng đối với phần mềm AI."
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "summary_vi": "Nvidia vừa giới thiệu mô hình ra quyết định trọng số mở (open-weight decision model) đầu tiên nhằm cạnh tranh trong lĩnh vực AI giải quyết vấn đề phức tạp. Động thái này giúp cộng đồng nghiên cứu dễ dàng tiếp cận và tùy biến các mô hình lý luận nâng cao.",
+      "why_it_matters": "Đây là cơ hội tốt để sinh viên trực tiếp thử nghiệm và nghiên cứu các mô hình ra quyết định tiên tiến vốn thường bị đóng kín."
     },
     {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "title_vi": "Bác sĩ được trả 500 USD mỗi giờ để tạo bản sao AI của chính mình",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "summary_vi": "Nhiều công ty dược phẩm đang chuyển sang phỏng vấn các bản sao AI (AI clones) của bác sĩ thay vì phỏng vấn trực tiếp nhằm giảm chi phí nghiên cứu thị trường. Các bác sĩ được trả mức phí cao để cung cấp dữ liệu huấn luyện, tạo ra bản sao kỹ thuật số mô phỏng chính xác thói quen kê đơn và quyết định y khoa của họ. Dù giúp tiết kiệm thời gian, mô hình này cũng dấy lên lo ngại về độ tin cậy của dữ liệu thu được.",
-      "why_it_matters": "Giúp sinh viên Data Science thấy được ứng dụng thực tế của AI Persona/Digital Twin trong ngành y tế và bài toán về độ chính xác khi mô phỏng dữ liệu chuyên gia."
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "title_vi": "Neuralwatt tuyên bố có thể gấp đôi năng lực suy luận AI mà không cần thêm nhà máy điện",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "summary_vi": "Startup Neuralwatt phát triển phần mềm tối ưu hóa giúp các trung tâm dữ liệu hiện tại xử lý lượng tác vụ suy luận gấp đôi mà không làm gia tăng mức tiêu thụ điện năng. Giải pháp này giúp giải quyết rào cản lớn về thiếu hụt năng lượng trong hạ tầng tính toán AI hiện nay.",
+      "why_it_matters": "Giúp sinh viên nhận thức được tầm quan trọng của việc tối ưu hóa hiệu năng thuật toán và năng lượng trong triển khai mô hình lớn."
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "title_vi": "Đơn vị kiểm định an toàn AI Goodfire gọi vốn 200 triệu USD ở mức định giá 2,1 tỷ USD",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary_vi": "Goodfire, đối tác kiểm định an toàn AI cho OpenAI, vừa huy động thành công 200 triệu USD với định giá 2,1 tỷ USD. Nguồn vốn này sẽ dùng để phát triển các công cụ phân tích và kiểm soát chuyên sâu đối với hành vi của các mô hình AI thế hệ mới.",
+      "why_it_matters": "Cho thấy an toàn AI (AI Safety) và kiểm định mô hình đang trở thành một lĩnh vực đắt giá với nhiều cơ hội nghề nghiệp mới."
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "title_vi": "Kiến trúc RAI giúp AI agent tự tiến hóa từ các thất bại trong môi trường thực tế",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "summary_vi": "Nghiên cứu đề xuất kiến trúc Reflect-Abstract-Integrate (RAI) giúp các AI agent tự cải thiện mà không cần huấn luyện lại tham số thông qua việc phân tích chuỗi nguyên nhân gây lỗi. Thay vì bỏ qua lỗi, hệ thống trích xuất bài học để cập nhật tri thức cho các lần thực thi tiếp theo.",
+      "why_it_matters": "Cung cấp phương pháp luận mới giúp sinh viên thiết kế các hệ thống agent có khả năng tự phục hồi và học hỏi liên tục trong thực tế."
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "title_vi": "AI đã dạy robot suy nghĩ, giờ đây chúng cần học cách vận động",
+      "source": "MIT Technology Review - AI",
+      "url": "https://www.technologyreview.com/2026/12/15/robots-learn-to-move/",
+      "summary_vi": "Mặc dù các mô hình AI hiện đại rất giỏi trong việc lập kế hoạch, các robot vật lý vẫn gặp khó khăn khi thực thi nhiệm vụ nhanh chóng và chính xác. Bài viết chỉ ra rằng dữ liệu từ internet hay video là chưa đủ, robot phải tự rèn luyện trực tiếp trên cơ thể của chính mình.",
+      "why_it_matters": "Giúp sinh viên hiểu rõ thách thức thực tế trong việc kết hợp phần mềm AI tư duy với hệ thống phần cứng điều khiển cơ học."
     }
   ]
 }

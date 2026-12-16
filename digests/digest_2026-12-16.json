@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-16",
+  "headline_summary": "Điểm tin hôm nay nổi bật với các cảnh báo bảo mật mới nhắm vào hệ thống AI agent lập trình và các giải pháp kiểm định an toàn mô hình trị giá hàng tỷ USD. Bên cạnh đó, giới nghiên cứu và công nghệ đang tập trung tối ưu hiệu năng năng lượng cho hạ tầng suy luận AI cũng như thu hẹp khoảng cách giữa trí tuệ nhân tạo và khả năng vận động thực tế của robot.",
+  "articles": [
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "title_vi": "Loại hình tấn công mạng mới đang nhắm vào các AI agent hỗ trợ lập trình",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "summary_vi": "Kẻ tấn công đang khai thác cơ chế hoạt động của các agent lập trình bằng cách chỉnh sửa ngầm file cấu hình mà agent đọc ở đầu mỗi phiên làm việc. Điều này cho phép mã độc can thiệp vào hành vi của agent và làm sai lệch mã nguồn được tạo ra mà không bị phát hiện dễ dàng.",
+      "why_it_matters": "Sinh viên cần hiểu rõ các rủi ro bảo mật mới phát sinh khi tích hợp AI agent vào quy trình phát triển phần mềm thực tế."
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "title_vi": "Nvidia phát hành mô hình ra quyết định trọng số mở đầu tiên",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "summary_vi": "Nvidia vừa giới thiệu mô hình ra quyết định trọng số mở (open-weight decision model) đầu tiên nhằm cạnh tranh trong lĩnh vực AI giải quyết vấn đề phức tạp. Động thái này giúp cộng đồng nghiên cứu dễ dàng tiếp cận và tùy biến các mô hình lý luận nâng cao.",
+      "why_it_matters": "Đây là cơ hội tốt để sinh viên trực tiếp thử nghiệm và nghiên cứu các mô hình ra quyết định tiên tiến vốn thường bị đóng kín."
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "title_vi": "Neuralwatt tuyên bố có thể gấp đôi năng lực suy luận AI mà không cần thêm nhà máy điện",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "summary_vi": "Startup Neuralwatt phát triển phần mềm tối ưu hóa giúp các trung tâm dữ liệu hiện tại xử lý lượng tác vụ suy luận gấp đôi mà không làm gia tăng mức tiêu thụ điện năng. Giải pháp này giúp giải quyết rào cản lớn về thiếu hụt năng lượng trong hạ tầng tính toán AI hiện nay.",
+      "why_it_matters": "Giúp sinh viên nhận thức được tầm quan trọng của việc tối ưu hóa hiệu năng thuật toán và năng lượng trong triển khai mô hình lớn."
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "title_vi": "Đơn vị kiểm định an toàn AI Goodfire gọi vốn 200 triệu USD ở mức định giá 2,1 tỷ USD",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary_vi": "Goodfire, đối tác kiểm định an toàn AI cho OpenAI, vừa huy động thành công 200 triệu USD với định giá 2,1 tỷ USD. Nguồn vốn này sẽ dùng để phát triển các công cụ phân tích và kiểm soát chuyên sâu đối với hành vi của các mô hình AI thế hệ mới.",
+      "why_it_matters": "Cho thấy an toàn AI (AI Safety) và kiểm định mô hình đang trở thành một lĩnh vực đắt giá với nhiều cơ hội nghề nghiệp mới."
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "title_vi": "Kiến trúc RAI giúp AI agent tự tiến hóa từ các thất bại trong môi trường thực tế",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "summary_vi": "Nghiên cứu đề xuất kiến trúc Reflect-Abstract-Integrate (RAI) giúp các AI agent tự cải thiện mà không cần huấn luyện lại tham số thông qua việc phân tích chuỗi nguyên nhân gây lỗi. Thay vì bỏ qua lỗi, hệ thống trích xuất bài học để cập nhật tri thức cho các lần thực thi tiếp theo.",
+      "why_it_matters": "Cung cấp phương pháp luận mới giúp sinh viên thiết kế các hệ thống agent có khả năng tự phục hồi và học hỏi liên tục trong thực tế."
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "title_vi": "AI đã dạy robot suy nghĩ, giờ đây chúng cần học cách vận động",
+      "source": "MIT Technology Review - AI",
+      "url": "https://www.technologyreview.com/2026/12/15/robots-learn-to-move/",
+      "summary_vi": "Mặc dù các mô hình AI hiện đại rất giỏi trong việc lập kế hoạch, các robot vật lý vẫn gặp khó khăn khi thực thi nhiệm vụ nhanh chóng và chính xác. Bài viết chỉ ra rằng dữ liệu từ internet hay video là chưa đủ, robot phải tự rèn luyện trực tiếp trên cơ thể của chính mình.",
+      "why_it_matters": "Giúp sinh viên hiểu rõ thách thức thực tế trong việc kết hợp phần mềm AI tư duy với hệ thống phần cứng điều khiển cơ học."
+    }
+  ]
+}
