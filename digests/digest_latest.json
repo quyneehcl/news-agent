@@ -1,54 +1,62 @@
 {
-  "date": "2026-12-16",
-  "headline_summary": "Điểm tin hôm nay nổi bật với các cảnh báo bảo mật mới nhắm vào hệ thống AI agent lập trình và các giải pháp kiểm định an toàn mô hình trị giá hàng tỷ USD. Bên cạnh đó, giới nghiên cứu và công nghệ đang tập trung tối ưu hiệu năng năng lượng cho hạ tầng suy luận AI cũng như thu hẹp khoảng cách giữa trí tuệ nhân tạo và khả năng vận động thực tế của robot.",
+  "date": "2026-12-17",
+  "headline_summary": "Xu hướng nổi bật hôm nay tập trung mạnh mẽ vào khía cạnh an ninh mạng và an toàn của các tác nhân AI (Agent Safety) với việc Google tung ra mô hình chuyên biệt Gemini Titanium và các đợt gọi vốn hàng tỷ USD trong ngành. Bên cạnh đó, các nghiên cứu mới trên arXiv đang đẩy mạnh việc tối ưu hóa kiến trúc AI, từ việc huấn luyện mạng cổng logic không dùng số thực đến cải tiến khả năng xử lý đồ thị cho LLM. Ngoài ra, báo cáo mới cho thấy lưu lượng bot tự động đã chính thức vượt qua con người trên Internet, tạo ra thách thức lớn về dữ liệu sạch cho các mô hình AI tương lai.",
   "articles": [
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "title_vi": "Loại hình tấn công mạng mới đang nhắm vào các AI agent hỗ trợ lập trình",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "summary_vi": "Kẻ tấn công đang khai thác cơ chế hoạt động của các agent lập trình bằng cách chỉnh sửa ngầm file cấu hình mà agent đọc ở đầu mỗi phiên làm việc. Điều này cho phép mã độc can thiệp vào hành vi của agent và làm sai lệch mã nguồn được tạo ra mà không bị phát hiện dễ dàng.",
-      "why_it_matters": "Sinh viên cần hiểu rõ các rủi ro bảo mật mới phát sinh khi tích hợp AI agent vào quy trình phát triển phần mềm thực tế."
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "title_vi": "Google ra mắt Titanium, mô hình AI chuyên biệt đầu tiên về an ninh mạng",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary_vi": "Google vừa chính thức giới thiệu Gemini Titanium, mô hình AI tiên tiến đầu tiên được thiết kế chuyên biệt cho phòng thủ an ninh mạng. Mô hình này sở hữu năng lực phân tích vượt trội và đã hỗ trợ các nhà nghiên cứu phát hiện nhiều lỗ hổng zero-day nguy hiểm trên các hệ thống cốt lõi.",
+      "why_it_matters": "Bài viết giúp sinh viên hiểu rõ ứng dụng thực tế của LLM trong lĩnh vực an ninh mạng và xu hướng phát triển các mô hình AI chuyên biệt theo miền (domain-specific models)."
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "title_vi": "Nvidia phát hành mô hình ra quyết định trọng số mở đầu tiên",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "summary_vi": "Nvidia vừa giới thiệu mô hình ra quyết định trọng số mở (open-weight decision model) đầu tiên nhằm cạnh tranh trong lĩnh vực AI giải quyết vấn đề phức tạp. Động thái này giúp cộng đồng nghiên cứu dễ dàng tiếp cận và tùy biến các mô hình lý luận nâng cao.",
-      "why_it_matters": "Đây là cơ hội tốt để sinh viên trực tiếp thử nghiệm và nghiên cứu các mô hình ra quyết định tiên tiến vốn thường bị đóng kín."
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "title_vi": "Cựu nghiên cứu sinh cáo buộc OpenAI và Anthropic nới lỏng tiêu chuẩn an toàn để duy trì sức cạnh tranh",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary_vi": "Tuyên bố tuyên thệ từ các cựu nghiên cứu sinh tại OpenAI và Anthropic đã dấy lên nghi vấn về việc áp lực thương mại và sự cạnh tranh khốc liệt đang làm suy yếu các quy trình kiểm duyệt an toàn AI nội bộ. Những tiết lộ này cho thấy sự đánh đổi giữa tiến độ thương mại hóa và cam kết phát triển AI an toàn.",
+      "why_it_matters": "Đây là bài học quan trọng về đạo đức AI (AI Ethics) và thực tế quản trị rủi ro mà các kỹ sư AI tương lai sẽ phải đối mặt trong môi trường doanh nghiệp."
     },
     {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "title_vi": "Neuralwatt tuyên bố có thể gấp đôi năng lực suy luận AI mà không cần thêm nhà máy điện",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "summary_vi": "Startup Neuralwatt phát triển phần mềm tối ưu hóa giúp các trung tâm dữ liệu hiện tại xử lý lượng tác vụ suy luận gấp đôi mà không làm gia tăng mức tiêu thụ điện năng. Giải pháp này giúp giải quyết rào cản lớn về thiếu hụt năng lượng trong hạ tầng tính toán AI hiện nay.",
-      "why_it_matters": "Giúp sinh viên nhận thức được tầm quan trọng của việc tối ưu hóa hiệu năng thuật toán và năng lượng trong triển khai mô hình lớn."
+      "title": "Bots have taken over the internet. The data confirms it",
+      "title_vi": "Bot tự động đã chiếm lĩnh Internet: Dữ liệu thực tế xác nhận",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "summary_vi": "Báo cáo tổng kết mới nhất từ Cloudflare xác nhận lượng lưu lượng do bot tạo ra trên Internet đã lần đầu tiên vượt qua lưu lượng do con người tạo ra. Sự bùng nổ của các tác nhân AI và công cụ tự động hóa khiến không gian mạng trở nên dày đặc dữ liệu máy tạo nhưng thiếu vắng tương tác thực sự.",
+      "why_it_matters": "Hiện tượng này cảnh báo nguy cơ cạn kiệt dữ liệu do con người tạo ra (human data) và bài toán lọc nhiễu dữ liệu rác khi thu thập dataset cho mô hình AI."
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "title_vi": "Đơn vị kiểm định an toàn AI Goodfire gọi vốn 200 triệu USD ở mức định giá 2,1 tỷ USD",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "summary_vi": "Goodfire, đối tác kiểm định an toàn AI cho OpenAI, vừa huy động thành công 200 triệu USD với định giá 2,1 tỷ USD. Nguồn vốn này sẽ dùng để phát triển các công cụ phân tích và kiểm soát chuyên sâu đối với hành vi của các mô hình AI thế hệ mới.",
-      "why_it_matters": "Cho thấy an toàn AI (AI Safety) và kiểm định mô hình đang trở thành một lĩnh vực đắt giá với nhiều cơ hội nghề nghiệp mới."
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "title_vi": "Startup an ninh mạng Cyera định giá 20 tỷ USD sau khi gọi vốn 1 tỷ USD cho an toàn Agent",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "summary_vi": "Cyera, nền tảng phần mềm giúp các doanh nghiệp giám sát và phê duyệt hành vi của các tác nhân AI, vừa huy động thành công 1 tỷ USD, nâng định giá công ty lên 20 tỷ USD. Khoản đầu tư khổng lồ này phản ánh nỗi lo ngại ngày càng tăng của doanh nghiệp khi triển khai AI agent vào các quy trình tự động hóa thực tế.",
+      "why_it_matters": "Cho thấy sự chuyển dịch thị trường từ phát triển mô hình thuần túy sang xây dựng hạ tầng giám sát và kiểm soát an toàn cho các hệ thống tác nhân AI (Agentic AI)."
     },
     {
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "title_vi": "Kiến trúc RAI giúp AI agent tự tiến hóa từ các thất bại trong môi trường thực tế",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.19200",
-      "summary_vi": "Nghiên cứu đề xuất kiến trúc Reflect-Abstract-Integrate (RAI) giúp các AI agent tự cải thiện mà không cần huấn luyện lại tham số thông qua việc phân tích chuỗi nguyên nhân gây lỗi. Thay vì bỏ qua lỗi, hệ thống trích xuất bài học để cập nhật tri thức cho các lần thực thi tiếp theo.",
-      "why_it_matters": "Cung cấp phương pháp luận mới giúp sinh viên thiết kế các hệ thống agent có khả năng tự phục hồi và học hỏi liên tục trong thực tế."
+      "title": "Deep Latent State Propagation for Autoregressive Transformers",
+      "title_vi": "Lan truyền trạng thái ẩn sâu cho các mô hình Transformer tự hồi quy",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.23076",
+      "summary_vi": "Nghiên cứu giới thiệu phương pháp Deep Latent State Propagation (DLSP), giúp truyền trực tiếp trạng thái ẩn liên tục giữa các token bên cạnh cơ chế tự chú ý nguyên nhân (causal self-attention). Phương pháp này giúp mô hình duy trì ngữ cảnh sâu hơn mà không làm biến dạng quỹ đạo lan truyền tự hồi quy.",
+      "why_it_matters": "Cung cấp một hướng đi mới trong việc tối ưu hóa kiến trúc Transformer nhằm nâng cao năng lực xử lý chuỗi dài và bộ nhớ dài hạn."
     },
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "title_vi": "AI đã dạy robot suy nghĩ, giờ đây chúng cần học cách vận động",
-      "source": "MIT Technology Review - AI",
-      "url": "https://www.technologyreview.com/2026/12/15/robots-learn-to-move/",
-      "summary_vi": "Mặc dù các mô hình AI hiện đại rất giỏi trong việc lập kế hoạch, các robot vật lý vẫn gặp khó khăn khi thực thi nhiệm vụ nhanh chóng và chính xác. Bài viết chỉ ra rằng dữ liệu từ internet hay video là chưa đủ, robot phải tự rèn luyện trực tiếp trên cơ thể của chính mình.",
-      "why_it_matters": "Giúp sinh viên hiểu rõ thách thức thực tế trong việc kết hợp phần mềm AI tư duy với hệ thống phần cứng điều khiển cơ học."
+      "title": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
+      "title_vi": "B-PAC: Huấn luyện 10 triệu cổng logic không cần số thực",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.23184",
+      "summary_vi": "Nghiên cứu xuất bản phương pháp B-PAC giúp huấn luyện các mạng cổng logic quy mô lên tới 10 triệu cổng mà không cần dùng đến các phép tính số thực tốn kém tài nguyên. Nhờ vận hành hoàn toàn bằng các phép toán bitwise, mô hình có tốc độ suy luận cực nhanh và tiết kiệm tối đa bộ nhớ.",
+      "why_it_matters": "Đặc biệt hữu ích cho sinh viên nghiên cứu về AI trên thiết bị biên (Edge AI) và tối ưu hóa phần cứng suy luận siêu nhẹ."
+    },
+    {
+      "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+      "title_vi": "Biến LLM thành bộ giải tính toán đồ thị thông qua cơ chế chú ý nhận biết cấu trúc",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.23088",
+      "summary_vi": "Nghiên cứu đề xuất khung làm việc TRACER nhằm khắc phục điểm yếu của LLM khi xử lý các bài toán đồ thị rời rạc. Bằng cách điều chỉnh cơ chế chú ý để nhận biết cấu trúc mạng đồ thị, TRACER giúp LLM trở thành bộ giải toán đồ thị gốc chính xác hơn.",
+      "why_it_matters": "Giúp sinh viên khám phá sự kết hợp giữa mô hình ngôn ngữ lớn và lý thuyết đồ thị (Graph Neural Networks), mở rộng khả năng suy luận thuật toán của AI."
     }
   ]
 }
