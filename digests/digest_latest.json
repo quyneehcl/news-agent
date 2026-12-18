@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-17",
-  "headline_summary": "Xu hướng nổi bật hôm nay tập trung mạnh mẽ vào khía cạnh an ninh mạng và an toàn của các tác nhân AI (Agent Safety) với việc Google tung ra mô hình chuyên biệt Gemini Titanium và các đợt gọi vốn hàng tỷ USD trong ngành. Bên cạnh đó, các nghiên cứu mới trên arXiv đang đẩy mạnh việc tối ưu hóa kiến trúc AI, từ việc huấn luyện mạng cổng logic không dùng số thực đến cải tiến khả năng xử lý đồ thị cho LLM. Ngoài ra, báo cáo mới cho thấy lưu lượng bot tự động đã chính thức vượt qua con người trên Internet, tạo ra thách thức lớn về dữ liệu sạch cho các mô hình AI tương lai.",
+  "date": "2026-12-18",
+  "headline_summary": "Xu hướng AI hôm nay nổi bật với cuộc đua mô hình mã nguồn mở giá rẻ từ Mistral để đối đầu với các đối thủ Trung Quốc, cùng sự tăng tốc của AI trong ứng dụng khoa học sinh học. Đáng chú ý, các nghiên cứu mới đang tập trung mạnh vào tối ưu hiệu năng suy luận mô hình và phát triển các hệ thống AI Agent tự cải thiện và kiểm toán an toàn.",
   "articles": [
     {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "title_vi": "Google ra mắt Titanium, mô hình AI chuyên biệt đầu tiên về an ninh mạng",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "summary_vi": "Google vừa chính thức giới thiệu Gemini Titanium, mô hình AI tiên tiến đầu tiên được thiết kế chuyên biệt cho phòng thủ an ninh mạng. Mô hình này sở hữu năng lực phân tích vượt trội và đã hỗ trợ các nhà nghiên cứu phát hiện nhiều lỗ hổng zero-day nguy hiểm trên các hệ thống cốt lõi.",
-      "why_it_matters": "Bài viết giúp sinh viên hiểu rõ ứng dụng thực tế của LLM trong lĩnh vực an ninh mạng và xu hướng phát triển các mô hình AI chuyên biệt theo miền (domain-specific models)."
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title_vi": "Mistral ra mắt hai mô hình AI mã nguồn mở mới nhằm cạnh tranh vị thế với Trung Quốc",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary_vi": "Công ty khởi nghiệp Mistral của Pháp vừa phát hành hai mô hình mã nguồn mở kích thước nhỏ nhưng đạt hiệu suất cao. Các mô hình này được thiết kế nhằm cạnh tranh trực tiếp với các mô hình Trung Quốc về cả tốc độ lẫn chi phí triển khai cho nhà phát triển.",
+      "why_it_matters": "Giúp sinh viên cập nhật xu hướng phát triển các mô hình ngôn ngữ nhỏ gọn (SLM) với chi phí tối ưu nhưng hiệu năng vượt trội."
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "title_vi": "Cựu nghiên cứu sinh cáo buộc OpenAI và Anthropic nới lỏng tiêu chuẩn an toàn để duy trì sức cạnh tranh",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary_vi": "Tuyên bố tuyên thệ từ các cựu nghiên cứu sinh tại OpenAI và Anthropic đã dấy lên nghi vấn về việc áp lực thương mại và sự cạnh tranh khốc liệt đang làm suy yếu các quy trình kiểm duyệt an toàn AI nội bộ. Những tiết lộ này cho thấy sự đánh đổi giữa tiến độ thương mại hóa và cam kết phát triển AI an toàn.",
-      "why_it_matters": "Đây là bài học quan trọng về đạo đức AI (AI Ethics) và thực tế quản trị rủi ro mà các kỹ sư AI tương lai sẽ phải đối mặt trong môi trường doanh nghiệp."
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "title_vi": "Anthropic đầu tư 100 triệu USD hỗ trợ các nhà khoa học giải quyết bài toán sinh học bằng AI",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "summary_vi": "Anthropic công bố chương trình tài trợ trị giá tới 100 triệu USD dành cho các nhà nghiên cứu thực hiện các bài toán sinh học do mô hình Claude đề xuất. Ý tưởng này kỳ vọng tăng tốc các phát minh y sinh, dù vẫn có những tranh luận xung quanh việc để AI định hướng nghiên cứu.",
+      "why_it_matters": "Đây là minh chứng rõ nét cho xu hướng AI for Science, mở ra nhiều cơ hội nghiên cứu liên ngành cho sinh viên AI và Data Science."
     },
     {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "title_vi": "Bot tự động đã chiếm lĩnh Internet: Dữ liệu thực tế xác nhận",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "summary_vi": "Báo cáo tổng kết mới nhất từ Cloudflare xác nhận lượng lưu lượng do bot tạo ra trên Internet đã lần đầu tiên vượt qua lưu lượng do con người tạo ra. Sự bùng nổ của các tác nhân AI và công cụ tự động hóa khiến không gian mạng trở nên dày đặc dữ liệu máy tạo nhưng thiếu vắng tương tác thực sự.",
-      "why_it_matters": "Hiện tượng này cảnh báo nguy cơ cạn kiệt dữ liệu do con người tạo ra (human data) và bài toán lọc nhiễu dữ liệu rác khi thu thập dataset cho mô hình AI."
+      "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
+      "title_vi": "Hướng tới tiền huấn luyện và mở rộng mô hình ngôn ngữ mạch Boolean thuần túy",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25444",
+      "summary_vi": "Nghiên cứu giới thiệu BoolGPT, một mô hình ngôn ngữ tự hồi quy huấn luyện trực tiếp các cổng logic Boolean thay vì dùng ma trận trọng số dấu phẩy động. Cách tiếp cận này loại bỏ việc lưu trữ số thực, hướng tới việc tối ưu phần cứng và tốc độ tính toán ở cấp độ thiết kế mạch.",
+      "why_it_matters": "Bài báo gợi mở một hướng đi đột phá về tối ưu hóa phần cứng và kiến trúc AI cơ bản nằm ngoài Deep Learning truyền thống."
     },
     {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "title_vi": "Startup an ninh mạng Cyera định giá 20 tỷ USD sau khi gọi vốn 1 tỷ USD cho an toàn Agent",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "summary_vi": "Cyera, nền tảng phần mềm giúp các doanh nghiệp giám sát và phê duyệt hành vi của các tác nhân AI, vừa huy động thành công 1 tỷ USD, nâng định giá công ty lên 20 tỷ USD. Khoản đầu tư khổng lồ này phản ánh nỗi lo ngại ngày càng tăng của doanh nghiệp khi triển khai AI agent vào các quy trình tự động hóa thực tế.",
-      "why_it_matters": "Cho thấy sự chuyển dịch thị trường từ phát triển mô hình thuần túy sang xây dựng hạ tầng giám sát và kiểm soát an toàn cho các hệ thống tác nhân AI (Agentic AI)."
+      "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+      "title_vi": "Mô hình hóa phần thưởng tiến trình Hindsight cho học tăng cường trong AI Agent nhiều lượt",
+      "source": "arXiv cs.LG (Machine Learning)",
+      "url": "https://arxiv.org/abs/2612.25436",
+      "summary_vi": "Bài báo đề xuất phương pháp gán nhãn phần thưởng tiến trình (PRM) bằng cách quan sát toàn bộ quỹ đạo tương tác sau khi hoàn thành (hindsight). Kỹ thuật này giúp cải thiện độ chính xác khi huấn luyện học tăng cường (RL) cho các mô hình Agent giao tiếp nhiều lượt.",
+      "why_it_matters": "Cung cấp giải pháp thiết thực cho sinh viên quan tâm đến Học tăng cường (RL) và kỹ thuật huấn luyện AI Agent thông minh."
     },
     {
-      "title": "Deep Latent State Propagation for Autoregressive Transformers",
-      "title_vi": "Lan truyền trạng thái ẩn sâu cho các mô hình Transformer tự hồi quy",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23076",
-      "summary_vi": "Nghiên cứu giới thiệu phương pháp Deep Latent State Propagation (DLSP), giúp truyền trực tiếp trạng thái ẩn liên tục giữa các token bên cạnh cơ chế tự chú ý nguyên nhân (causal self-attention). Phương pháp này giúp mô hình duy trì ngữ cảnh sâu hơn mà không làm biến dạng quỹ đạo lan truyền tự hồi quy.",
-      "why_it_matters": "Cung cấp một hướng đi mới trong việc tối ưu hóa kiến trúc Transformer nhằm nâng cao năng lực xử lý chuỗi dài và bộ nhớ dài hạn."
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "title_vi": "Các chuyên gia đề xuất dùng Agent AI để tự động kiểm toán các phòng thí nghiệm AI lớn",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "summary_vi": "Các nhà nghiên cứu từ OpenAI và Anthropic đề xuất giải pháp nhúng các Agent AI đáng tin cậy vào quy trình nội bộ của các công ty AI hàng đầu. Các Agent này sẽ đóng vai trò kiểm toán viên tự động nhằm liên tục giám sát và đảm bảo các mô hình tiên tiến tuân thủ chuẩn mực an toàn.",
+      "why_it_matters": "Giúp sinh viên cập nhật các xu hướng và công cụ mới nhất trong lĩnh vực an toàn AI (AI Safety) và quản trị mô hình."
     },
     {
-      "title": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
-      "title_vi": "B-PAC: Huấn luyện 10 triệu cổng logic không cần số thực",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23184",
-      "summary_vi": "Nghiên cứu xuất bản phương pháp B-PAC giúp huấn luyện các mạng cổng logic quy mô lên tới 10 triệu cổng mà không cần dùng đến các phép tính số thực tốn kém tài nguyên. Nhờ vận hành hoàn toàn bằng các phép toán bitwise, mô hình có tốc độ suy luận cực nhanh và tiết kiệm tối đa bộ nhớ.",
-      "why_it_matters": "Đặc biệt hữu ích cho sinh viên nghiên cứu về AI trên thiết bị biên (Edge AI) và tối ưu hóa phần cứng suy luận siêu nhẹ."
+      "title": "Zero Entropy Speculative Decoding",
+      "title_vi": "Giải mã suy đoán với Entropy bằng không giúp tăng tốc mô hình ngôn ngữ",
+      "source": "arXiv cs.LG (Machine Learning)",
+      "url": "https://arxiv.org/abs/2612.25280",
+      "summary_vi": "Các tác giả đề xuất cải tiến kỹ thuật Speculative Decoding bằng cách cố định chuỗi bit ngẫu nhiên khi lấy mẫu xác suất. Kỹ thuật này biến quá trình sinh chuỗi của mô hình đích thành xác định, giúp tăng tốc độ suy luận đáng kể mà vẫn giữ nguyên chất lượng.",
+      "why_it_matters": "Là phương pháp tối ưu suy luận (LLM Inference) quan trọng giúp sinh viên áp dụng vào bài toán giảm độ trễ khi triển khai mô hình thực tế."
     },
     {
-      "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
-      "title_vi": "Biến LLM thành bộ giải tính toán đồ thị thông qua cơ chế chú ý nhận biết cấu trúc",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23088",
-      "summary_vi": "Nghiên cứu đề xuất khung làm việc TRACER nhằm khắc phục điểm yếu của LLM khi xử lý các bài toán đồ thị rời rạc. Bằng cách điều chỉnh cơ chế chú ý để nhận biết cấu trúc mạng đồ thị, TRACER giúp LLM trở thành bộ giải toán đồ thị gốc chính xác hơn.",
-      "why_it_matters": "Giúp sinh viên khám phá sự kết hợp giữa mô hình ngôn ngữ lớn và lý thuyết đồ thị (Graph Neural Networks), mở rộng khả năng suy luận thuật toán của AI."
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "title_vi": "Meta mở rộng mô hình giọng nói Muse cho các nhà phát triển ứng dụng",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "summary_vi": "Meta chính thức mở quyền truy cập mô hình giọng nói Muse cho cộng đồng lập trình viên bên ngoài tích hợp vào ứng dụng. Mô hình này cho phép tạo ra các cuộc trò chuyện bằng giọng nói tự nhiên theo thời gian thực với độ trễ thấp.",
+      "why_it_matters": "Mở ra cơ hội cho sinh viên thực hành xây dựng các ứng dụng giao tiếp đa phương thức (Multimodal Voice AI) tiên tiến."
     }
   ]
 }
