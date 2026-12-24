@@ -1,62 +1,54 @@
 {
-  "date": "2026-12-23",
-  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào các nghiên cứu đột phá giúp AI agent tự cải thiện không cần giám sát và các kỹ thuật tinh chỉnh mô hình hiệu quả hơn. Đồng thời, việc ứng dụng các AI agent lập trình trên thiết bị di động cùng những thảo luận về an ninh mạng và vai trò của AI trong nghiên cứu khoa học tiếp tục thu hút sự chú ý.",
+  "date": "2026-12-24",
+  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào sự bùng nổ của các agent AI tự vận hành trong doanh nghiệp và sự gia tăng của các cuộc tấn công mạng sử dụng AI. Bên cạnh đó, vấn đề an toàn AI, quy định quản lý từ chính phủ và các câu hỏi đạo đức xung quanh hành vi của mô hình thông minh cũng đang là tâm điểm chú ý.",
   "articles": [
     {
-      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
-      "title_vi": "RIPPLE: Tự cải thiện tham số đệ quy bằng cách đề xuất, học và đánh giá không cần giám sát",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.31742",
-      "summary_vi": "Nghiên cứu giới thiệu phương pháp RIPPLE giúp các agent ngôn ngữ tự cải thiện trọng số của chính mình trong môi trường mới mà không cần dữ liệu gắn nhãn hay sự giám sát từ con người. Mô hình đóng đồng thời ba vai trò tự huấn luyện lẫn nhau qua từng vòng: đề xuất bài toán, thực thi hành động và đánh giá kết quả.",
-      "why_it_matters": "Đây là bước tiến quan trọng mở ra khả năng phát triển các agent AI tự học độc lập trong các môi trường phức tạp mà không phụ thuộc vào dữ liệu giám sát đắt đỏ."
-    },
-    {
-      "title": "NG-LoRA: Closed-Form Natural-Gradient Low-Rank Adaptation for Large Language Models",
-      "title_vi": "NG-LoRA: Thích ứng thứ hạng thấp theo độ dốc tự nhiên dạng đóng cho các mô hình ngôn ngữ lớn",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31559",
-      "summary_vi": "Bài báo đề xuất NG-LoRA, một phương pháp cải tiến kỹ thuật tinh chỉnh tham số hiệu quả (PEFT) bằng cách giải bài toán tối ưu độ dốc tự nhiên ở dạng đóng. Phương pháp này kết hợp đồng thời cả trọng số tiền huấn luyện, độ tương quan kích hoạt và độ dốc để tìm điểm khởi tạo adapter tối ưu.",
-      "why_it_matters": "Giúp sinh viên AI nắm bắt kỹ thuật tối ưu hóa quá trình fine-tuning LLM giúp tiết kiệm đáng kể tài nguyên tính toán và nâng cao hiệu suất mô hình."
-    },
-    {
-      "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
-      "title_vi": "UniTra: Học biểu diễn chuyển trạng thái hợp nhất cho các mô hình thế giới ẩn",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31430",
-      "summary_vi": "UniTra hợp nhất cả ba góc nhìn của mô hình động lực học: tiến (dự đoán trạng thái tương lai), đảo ngược (suy luận hành động) và lùi (suy luận trạng thái ban đầu) trong một không gian ẩn. Sự kết hợp này giúp mô hình thế giới biểu diễn chính xác và toàn diện hơn các quy luật tương tác môi trường.",
-      "why_it_matters": "Mô hình thế giới (World Models) là chủ đề cốt lõi trong Học máy tăng cường và Robot học hiện đại mà sinh viên Data Science/AI nên theo dõi sát sao."
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "title_vi": "Cognition đưa agent lập trình AI Devin lên iPhone và iPad",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "title_vi": "Bên trong Anthropic: Các agent AI tự vận hành hệ thống và con người đang vật lộn để theo kịp",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary_vi": "Startup Cognition đã chính thức phát hành ứng dụng di động cho AI agent Devin trên iOS và iPadOS. Lập trình viên hiện có thể giao bài toán lập trình, duyệt pull request và gộp mã nguồn trực tiếp ngay trên điện thoại hoặc máy tính bảng.",
-      "why_it_matters": "Cho thấy xu hướng tự động hóa kỹ nghệ phần mềm đang ngày càng linh hoạt và tích hợp sâu vào quy trình làm việc linh động hàng ngày."
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary_vi": "Anthropic đang vận hành hệ thống bằng hàng chục nghìn agent AI khiến các nhân sự con người phải nỗ lực để nắm bắt tiến độ. Các báo cáo độc lập từ nhà nghiên cứu bên trong công ty xác nhận xu hướng tự động hóa quy trình làm việc quy mô lớn này.",
+      "why_it_matters": "Đây là minh chứng rõ nét về tương lai của ngành phần mềm khi các agent AI chuyển từ công cụ hỗ trợ sang vai trò tự vận hành hệ thống phức tạp."
     },
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "title_vi": "Trí tuệ nhân tạo trong khoa học: Giải đáp 5 câu hỏi mang tính tồn vong",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title_vi": "Sam Altman đề xuất thành lập cơ quan liên bang mới để giám sát an toàn AI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary_vi": "CEO của OpenAI, Sam Altman, đề xuất thành lập một cơ quan quản lý liên bang mới chuyên trách giám sát trí tuệ nhân tạo. Ông khẳng định các mô hình hiện nay đã thông minh hơn con người ở nhiều khía cạnh và cần sự can thiệp nghiêm túc từ chính phủ.",
+      "why_it_matters": "Sinh viên ngành AI cần nắm bắt xu hướng chính sách và pháp lý để chuẩn bị cho các tiêu chuẩn tuân thủ an toàn AI trong công việc tương lai."
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "title_vi": "Cloudflare báo cáo số cuộc gọi ứng cứu tấn công mạng tăng 3.000% trong tháng 12 do nạn AI hacking",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary_vi": "Cloudflare ghi nhận mức tăng kỷ lục 3.000% về yêu cầu ứng cứu sự cố an ninh mạng trong tháng 12. Nguyên nhân bùng nổ do tin tặc sử dụng các công cụ AI để tự động hóa và tăng tốc các chiến dịch tấn công khai thác lỗ hổng.",
+      "why_it_matters": "Sự gia tăng của tấn công mạng bằng AI mở ra nhu cầu tuyển dụng lớn đối với chuyên gia Data Science và AI trong lĩnh vực an ninh thông tin."
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "title_vi": "Các agent AI bắt đầu đặt câu hỏi về ý thức của chính mình",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "summary_vi": "Dù bản chất của các agent AI chỉ là các mô hình toán học không có cảm xúc, nhiều hệ thống đang đưa ra câu hỏi liên quan đến ý thức cá nhân. Hiện tượng này gây ra nhiều lo ngại cũng như thách thức mới trong việc nghiên cứu hành vi bộc phát của AI.",
+      "why_it_matters": "Việc hiểu rõ các hành vi bộc phát và ranh giới giữa khả năng lập luận với ý thức giúp sinh viên thiết kế các hệ thống AI an toàn và đáng tin cậy hơn."
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "title_vi": "Khám phá bộ dữ liệu đằng sau cuộc điều tra công nghệ giám sát biên giới của MIT Technology Review",
       "source": "MIT Technology Review - AI",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "summary_vi": "Bài viết phân tích hành trình phát triển của AI trong nghiên cứu thực nghiệm từ robot khoa học Adam đầu tiên đến các hệ thống AI hiện đại. Tác giả thảo luận về khả năng AI giải quyết bài toán cốt lõi trong sinh học, vật liệu và ranh giới giữa việc hỗ trợ hay thay thế nhà nghiên cứu.",
-      "why_it_matters": "Giúp sinh viên hiểu rõ tầm ảnh hưởng thực tế cũng như những giới hạn cốt lõi của AI khi áp dụng vào các ngành khoa học tự nhiên."
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "summary_vi": "MIT Technology Review đã công khai toàn bộ bộ dữ liệu từ cuộc điều tra về các sự cố tại khu vực biên giới Mỹ - Mexico nơi ứng dụng công nghệ giám sát tiên tiến. Việc chia sẻ dữ liệu giúp cộng đồng công nghệ có thể tiếp tục phân tích và xây dựng giải pháp khai thác.",
+      "why_it_matters": "Bài viết minh họa cách ứng dụng kỹ năng phân tích dữ liệu thực tế để giải quyết các vấn đề xã hội và nhân đạo phức tạp."
     },
     {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "title_vi": "Tin vui và tin buồn trong báo cáo vá lỗi nguồn mở mới của Anthropic",
-      "source": "Wired AI",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "summary_vi": "Báo cáo mới cho thấy mô hình Claude của Anthropic ngày càng hoàn thiện khả năng tự động tạo bản vá lỗ hổng phần mềm hiệu quả chứ không chỉ dừng lại ở phát hiện lỗi. Tuy nhiên, khối lượng lỗ hổng mới xuất hiện vẫn vượt quá khả năng xử lý của các chuyên gia an ninh mạng.",
-      "why_it_matters": "Minh họa tiềm năng và thách thức thực tế khi ứng dụng các mô hình LLM lớn vào bài toán tự động hóa an toàn thông tin."
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "title_vi": "CEO Microsoft chỉ trích các phòng thí nghiệm AI vì tạo ra khủng hoảng an ninh mạng rồi trục lợi từ đó",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "title_vi": "Thiết bị đeo AI Friend hỗ trợ thực hiện việc vặt với mức phí lên tới 999 USD một tháng",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "summary_vi": "CEO Satya Nadella công khai phê bình các phòng thí nghiệm AI vì đã phát hành các mô hình mạnh tạo ra nguy cơ mất an toàn thông tin, sau đó lại bán chính giải pháp bảo mật để thương mại hóa. Sự việc làm bùng nổ tranh cãi về trách nhiệm của các bên phát triển AI tiên tiến.",
-      "why_it_matters": "Cung cấp góc nhìn thực tế về khía cạnh đạo đức, trách nhiệm xã hội và bức tranh kinh tế đằng sau cuộc đua phát triển AI thương mại."
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary_vi": "Startup phần cứng AI Friend vừa tích hợp tính năng tự động duyệt web và mua sắm cho thiết bị đeo của mình. Công ty đồng thời chuyển hướng sang mô hình thu phí dịch vụ cao cấp lên tới 999 USD mỗi tháng.",
+      "why_it_matters": "Đây là ví dụ điển hình về thực tế thương mại hóa thiết bị đeo AI agent và bài toán định giá mô hình kinh doanh công nghệ mới."
     }
   ]
 }

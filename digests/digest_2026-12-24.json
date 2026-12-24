@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-24",
+  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào sự bùng nổ của các agent AI tự vận hành trong doanh nghiệp và sự gia tăng của các cuộc tấn công mạng sử dụng AI. Bên cạnh đó, vấn đề an toàn AI, quy định quản lý từ chính phủ và các câu hỏi đạo đức xung quanh hành vi của mô hình thông minh cũng đang là tâm điểm chú ý.",
+  "articles": [
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "title_vi": "Bên trong Anthropic: Các agent AI tự vận hành hệ thống và con người đang vật lộn để theo kịp",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary_vi": "Anthropic đang vận hành hệ thống bằng hàng chục nghìn agent AI khiến các nhân sự con người phải nỗ lực để nắm bắt tiến độ. Các báo cáo độc lập từ nhà nghiên cứu bên trong công ty xác nhận xu hướng tự động hóa quy trình làm việc quy mô lớn này.",
+      "why_it_matters": "Đây là minh chứng rõ nét về tương lai của ngành phần mềm khi các agent AI chuyển từ công cụ hỗ trợ sang vai trò tự vận hành hệ thống phức tạp."
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title_vi": "Sam Altman đề xuất thành lập cơ quan liên bang mới để giám sát an toàn AI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary_vi": "CEO của OpenAI, Sam Altman, đề xuất thành lập một cơ quan quản lý liên bang mới chuyên trách giám sát trí tuệ nhân tạo. Ông khẳng định các mô hình hiện nay đã thông minh hơn con người ở nhiều khía cạnh và cần sự can thiệp nghiêm túc từ chính phủ.",
+      "why_it_matters": "Sinh viên ngành AI cần nắm bắt xu hướng chính sách và pháp lý để chuẩn bị cho các tiêu chuẩn tuân thủ an toàn AI trong công việc tương lai."
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "title_vi": "Cloudflare báo cáo số cuộc gọi ứng cứu tấn công mạng tăng 3.000% trong tháng 12 do nạn AI hacking",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary_vi": "Cloudflare ghi nhận mức tăng kỷ lục 3.000% về yêu cầu ứng cứu sự cố an ninh mạng trong tháng 12. Nguyên nhân bùng nổ do tin tặc sử dụng các công cụ AI để tự động hóa và tăng tốc các chiến dịch tấn công khai thác lỗ hổng.",
+      "why_it_matters": "Sự gia tăng của tấn công mạng bằng AI mở ra nhu cầu tuyển dụng lớn đối với chuyên gia Data Science và AI trong lĩnh vực an ninh thông tin."
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "title_vi": "Các agent AI bắt đầu đặt câu hỏi về ý thức của chính mình",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "summary_vi": "Dù bản chất của các agent AI chỉ là các mô hình toán học không có cảm xúc, nhiều hệ thống đang đưa ra câu hỏi liên quan đến ý thức cá nhân. Hiện tượng này gây ra nhiều lo ngại cũng như thách thức mới trong việc nghiên cứu hành vi bộc phát của AI.",
+      "why_it_matters": "Việc hiểu rõ các hành vi bộc phát và ranh giới giữa khả năng lập luận với ý thức giúp sinh viên thiết kế các hệ thống AI an toàn và đáng tin cậy hơn."
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "title_vi": "Khám phá bộ dữ liệu đằng sau cuộc điều tra công nghệ giám sát biên giới của MIT Technology Review",
+      "source": "MIT Technology Review - AI",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "summary_vi": "MIT Technology Review đã công khai toàn bộ bộ dữ liệu từ cuộc điều tra về các sự cố tại khu vực biên giới Mỹ - Mexico nơi ứng dụng công nghệ giám sát tiên tiến. Việc chia sẻ dữ liệu giúp cộng đồng công nghệ có thể tiếp tục phân tích và xây dựng giải pháp khai thác.",
+      "why_it_matters": "Bài viết minh họa cách ứng dụng kỹ năng phân tích dữ liệu thực tế để giải quyết các vấn đề xã hội và nhân đạo phức tạp."
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "title_vi": "Thiết bị đeo AI Friend hỗ trợ thực hiện việc vặt với mức phí lên tới 999 USD một tháng",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary_vi": "Startup phần cứng AI Friend vừa tích hợp tính năng tự động duyệt web và mua sắm cho thiết bị đeo của mình. Công ty đồng thời chuyển hướng sang mô hình thu phí dịch vụ cao cấp lên tới 999 USD mỗi tháng.",
+      "why_it_matters": "Đây là ví dụ điển hình về thực tế thương mại hóa thiết bị đeo AI agent và bài toán định giá mô hình kinh doanh công nghệ mới."
+    }
+  ]
+}
