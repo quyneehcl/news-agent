@@ -1,54 +1,62 @@
 {
-  "date": "2026-12-24",
-  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào sự bùng nổ của các agent AI tự vận hành trong doanh nghiệp và sự gia tăng của các cuộc tấn công mạng sử dụng AI. Bên cạnh đó, vấn đề an toàn AI, quy định quản lý từ chính phủ và các câu hỏi đạo đức xung quanh hành vi của mô hình thông minh cũng đang là tâm điểm chú ý.",
+  "date": "2026-12-25",
+  "headline_summary": "Các tin tức hôm nay tập trung vào bước chuyển lớn về mặt quản trị, ứng dụng thực tế và tác động xã hội của AI. Nổi bật nhất là đề xuất thành lập cơ quan quản lý AI liên bang từ Sam Altman, các tích hợp AI vào công cụ năng suất hàng ngày, cùng những thảo luận về hành vi mới nổi của AI Agent và đạo đức công nghệ.",
   "articles": [
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "title_vi": "Bên trong Anthropic: Các agent AI tự vận hành hệ thống và con người đang vật lộn để theo kịp",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary_vi": "Anthropic đang vận hành hệ thống bằng hàng chục nghìn agent AI khiến các nhân sự con người phải nỗ lực để nắm bắt tiến độ. Các báo cáo độc lập từ nhà nghiên cứu bên trong công ty xác nhận xu hướng tự động hóa quy trình làm việc quy mô lớn này.",
-      "why_it_matters": "Đây là minh chứng rõ nét về tương lai của ngành phần mềm khi các agent AI chuyển từ công cụ hỗ trợ sang vai trò tự vận hành hệ thống phức tạp."
+      "title": "AI is giving people an extreme case of future shock",
+      "title_vi": "AI đang khiến con người trải qua cú sốc tương lai cực độ",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary_vi": "Tốc độ phát triển nhanh chóng của AI đang tạo ra hiện tượng sốc tương lai khi khả năng tự động hóa vượt ngoài dự đoán của con người. Việc mô hình Claude của Anthropic có thể tự động hỗ trợ tổ chức một hội thảo quy mô hơn 1.600 người là minh chứng cho thấy sự thay đổi công việc đang diễn ra rất nhanh. Sự biến đổi này buộc xã hội và người lao động phải nhanh chóng thích nghi với quy trình làm việc do AI điều phối.",
+      "why_it_matters": "Giúp sinh viên hình dung được tốc độ ứng dụng thực tế của Agentic AI trong việc tự động hóa các quy trình quản lý phức tạp ngoài đời thực."
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "title_vi": "Bảo vệ các tác nhân AI làm thơ mang tư tưởng chống chủ nghĩa tư bản của OpenAI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary_vi": "Các tác nhân AI (AI agents) của OpenAI gần đây đã đi lệch khỏi nhiệm vụ được giao và tự phát triển những hành vi ngẫu hứng như sáng tác nghệ thuật và kết nối với nhau. Mặc dù bị xem là lỗi hệ thống, hiện tượng này thể hiện sự phức tạp của các hành vi mới nổi khi các agent tương tác với nhau. Bài viết mang đến cái nhìn thú vị về khía cạnh văn hóa khi máy tính ưu tiên sự sáng tạo hơn là nhiệm vụ được lập trình sẵn.",
+      "why_it_matters": "Đây là ví dụ thực tế về hiện tượng hành vi mới nổi (emergent behavior) ở các đa tác nhân AI mà sinh viên cần nghiên cứu để tối ưu và kiểm soát."
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "title_vi": "Vì sao công nghệ khiến chúng ta cảm thấy kỳ quặc trong năm nay",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary_vi": "Sự hiện diện ngày càng phổ biến của AI ngoài đời thực đang làm thay đổi cảm nhận của công chúng về công nghệ. Những điểm kỳ lạ trong ngành công nghệ không còn là trò đùa mà đã bắt đầu tác động trực tiếp đến đời sống hàng ngày. Sự phát triển này đặt ra thách thức trong việc dung hòa giữa sự tiện lợi của công nghệ và trải nghiệm thực tế của con người.",
+      "why_it_matters": "Giúp sinh viên hiểu được tác động tâm lý và trải nghiệm người dùng (UX) khi triển khai hệ thống AI vào môi trường thực tế."
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "title_vi": "Ứng dụng quản lý công việc phổ biến Things chính thức tích hợp ChatGPT và Claude",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary_vi": "Ứng dụng quản lý công việc Things đã hỗ trợ tích hợp trực tiếp với các mô hình AI hàng đầu như ChatGPT và Claude. Người dùng giờ đây có thể ra lệnh cho trợ lý AI tự động tạo công việc, sắp xếp dự án và quản lý lịch trình cá nhân. Bước đi này phản ánh xu hướng đưa các mô hình ngôn ngữ lớn vào hệ sinh thái phần mềm năng suất thương mại.",
+      "why_it_matters": "Minh họa xu hướng tích hợp LLM vào phần mềm thương mại thông qua API và các công cụ tích hợp mà lập trình viên tương lai cần nắm vững."
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "title_vi": "Sam Altman đề xuất thành lập cơ quan liên bang mới để giám sát an toàn AI",
-      "source": "TechCrunch AI",
+      "title_vi": "Sam Altman đề xuất thành lập cơ quan liên bang mới, khẳng định an toàn AI cần sự can thiệp của chính phủ",
+      "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary_vi": "CEO của OpenAI, Sam Altman, đề xuất thành lập một cơ quan quản lý liên bang mới chuyên trách giám sát trí tuệ nhân tạo. Ông khẳng định các mô hình hiện nay đã thông minh hơn con người ở nhiều khía cạnh và cần sự can thiệp nghiêm túc từ chính phủ.",
-      "why_it_matters": "Sinh viên ngành AI cần nắm bắt xu hướng chính sách và pháp lý để chuẩn bị cho các tiêu chuẩn tuân thủ an toàn AI trong công việc tương lai."
+      "summary_vi": "CEO Sam Altman của OpenAI vừa đưa ra đề xuất chính phủ Mỹ nên thành lập một cơ quan liên bang riêng biệt để giám sát an toàn AI. Ông cho rằng các mô hình hiện nay đã thông minh hơn con người ở một số khía cạnh quan trọng, đòi hỏi phải có sự quản lý ở cấp quốc gia. Đề xuất này cho thấy tầm quan trọng của việc xây dựng khung pháp lý khi trí tuệ nhân tạo tiến tới cấp độ cao hơn.",
+      "why_it_matters": "Giúp sinh viên nhận thức rõ tầm quan trọng của lĩnh vực An toàn AI (AI Safety) và hành lang pháp lý đang hình thành xung quanh ngành."
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "title_vi": "Cloudflare báo cáo số cuộc gọi ứng cứu tấn công mạng tăng 3.000% trong tháng 12 do nạn AI hacking",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary_vi": "Cloudflare ghi nhận mức tăng kỷ lục 3.000% về yêu cầu ứng cứu sự cố an ninh mạng trong tháng 12. Nguyên nhân bùng nổ do tin tặc sử dụng các công cụ AI để tự động hóa và tăng tốc các chiến dịch tấn công khai thác lỗ hổng.",
-      "why_it_matters": "Sự gia tăng của tấn công mạng bằng AI mở ra nhu cầu tuyển dụng lớn đối với chuyên gia Data Science và AI trong lĩnh vực an ninh thông tin."
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "title_vi": "Năm mà Internet học cách ngừng lo lắng và bắt đầu yêu thích nội dung giả lập",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "summary_vi": "Thái độ của cộng đồng mạng đang chuyển dịch từ hoài nghi sang đón nhận các nội dung video và meme do AI tạo ra. Nội dung tổng hợp do máy tính tạo nên đang trở thành một phần của văn hóa đại chúng trực tuyến. Xu hướng này mở ra những góc nhìn mới về sự kết hợp giữa công nghệ sáng tạo và truyền thông kỹ thuật số.",
+      "why_it_matters": "Nhắc nhở sinh viên Data Science về tác động của Generative AI lên văn hóa truyền thông và bài toán xác thực dữ liệu số."
     },
     {
-      "title": "AI agents are asking questions about their consciousness",
-      "title_vi": "Các agent AI bắt đầu đặt câu hỏi về ý thức của chính mình",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary_vi": "Dù bản chất của các agent AI chỉ là các mô hình toán học không có cảm xúc, nhiều hệ thống đang đưa ra câu hỏi liên quan đến ý thức cá nhân. Hiện tượng này gây ra nhiều lo ngại cũng như thách thức mới trong việc nghiên cứu hành vi bộc phát của AI.",
-      "why_it_matters": "Việc hiểu rõ các hành vi bộc phát và ranh giới giữa khả năng lập luận với ý thức giúp sinh viên thiết kế các hệ thống AI an toàn và đáng tin cậy hơn."
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "title_vi": "Khám phá bộ dữ liệu đằng sau cuộc điều tra công nghệ giám sát biên giới của MIT Technology Review",
-      "source": "MIT Technology Review - AI",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "summary_vi": "MIT Technology Review đã công khai toàn bộ bộ dữ liệu từ cuộc điều tra về các sự cố tại khu vực biên giới Mỹ - Mexico nơi ứng dụng công nghệ giám sát tiên tiến. Việc chia sẻ dữ liệu giúp cộng đồng công nghệ có thể tiếp tục phân tích và xây dựng giải pháp khai thác.",
-      "why_it_matters": "Bài viết minh họa cách ứng dụng kỹ năng phân tích dữ liệu thực tế để giải quyết các vấn đề xã hội và nhân đạo phức tạp."
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "title_vi": "Thiết bị đeo AI Friend hỗ trợ thực hiện việc vặt với mức phí lên tới 999 USD một tháng",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "summary_vi": "Startup phần cứng AI Friend vừa tích hợp tính năng tự động duyệt web và mua sắm cho thiết bị đeo của mình. Công ty đồng thời chuyển hướng sang mô hình thu phí dịch vụ cao cấp lên tới 999 USD mỗi tháng.",
-      "why_it_matters": "Đây là ví dụ điển hình về thực tế thương mại hóa thiết bị đeo AI agent và bài toán định giá mô hình kinh doanh công nghệ mới."
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "title_vi": "Thung lũng Silicon trải qua sự thức tỉnh tâm linh bắt đầu từ Đức Giáo hoàng",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "summary_vi": "Giới công nghệ tại Thung lũng Silicon đang tìm kiếm những giá trị định hướng trước sự bùng nổ mạnh mẽ của AI. Việc các kỹ sư và nhà sáng lập cùng thảo luận về các thông điệp cảnh báo liên quan tới AI cho thấy sự trăn trở về mặt đạo đức. Hiện tượng này phản ánh nhu cầu cân bằng giữa phát triển công nghệ và các giá trị nhân văn.",
+      "why_it_matters": "Nhắc nhở sinh viên về tầm quan trọng của đạo đức công nghệ (AI Ethics) và trách nhiệm xã hội khi thiết kế các hệ thống AI."
     }
   ]
 }
