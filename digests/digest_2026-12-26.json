@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-26",
+  "headline_summary": "Xu hướng nổi bật hôm nay tập trung vào việc đánh giá khả năng vận hành thực tế và bộ nhớ của các đại lý AI (AI Agents) trong môi trường doanh nghiệp phức tạp. Đáng chú ý, các nghiên cứu cũng chỉ ra những lỗ hổng suy luận thực tế của LLM cùng mối lo ngại ngày càng tăng về an toàn AI khiến làn sóng phản đối tốc độ phát triển công nghệ gia tăng.",
+  "articles": [
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "title_vi": "PEB: Bộ tiêu chuẩn đánh giá đại lý AI trên các hệ thống vận hành thực tế",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "summary_vi": "Nghiên cứu giới thiệu bộ tiêu chí PEB nhằm kiểm thử các đại lý AI trực tiếp trên những hệ thống kỹ thuật đang chạy thực tế thay vì các môi trường mô phỏng đóng băng. Phương pháp này giúp đo lường chính xác khả năng thực hiện thay đổi mã nguồn, quy trình phát hành và duy trì sự ổn định của hệ thống khi có người dùng thật.",
+      "why_it_matters": "Nghiên cứu giúp sinh viên hiểu cách đánh giá AI trong môi trường doanh nghiệp thực tế thay vì chỉ phụ thuộc vào điểm số kiểm thử lý thuyết."
+    },
+    {
+      "title": "Small Language Models as Autonomous Operational Agents",
+      "title_vi": "Mô hình ngôn ngữ nhỏ đóng vai trò đại lý vận hành tự chủ",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.38017",
+      "summary_vi": "Thay vì chỉ làm công cụ phụ trợ, nghiên cứu chứng minh một mô hình ngôn ngữ kích thước nhỏ 8B vẫn có thể đóng vai trò lập kế hoạch tự chủ trong quy trình xử lý sự cố. Nhờ kết hợp tiền huấn luyện tiếp diễn trên dữ liệu chuyên biệt và học máy tăng cường, mô hình nhỏ đạt hiệu quả cao mà không cần tới mô hình khổng lồ.",
+      "why_it_matters": "Đây là định hướng quan trọng giúp sinh viên học cách tối ưu hóa và triển khai các mô hình nhỏ (SLM) hiệu quả với chi phí thấp."
+    },
+    {
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "title_vi": "Từ Olympic đến bài toán thực tế: Vạch trần lỗ hổng suy luận của mô hình ngôn ngữ lớn",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "summary_vi": "Dù đạt thành tích cao trong các kỳ thi Olympic hay lập trình, các mô hình ngôn ngữ lớn vẫn gặp nhiều khó khăn trước các bài toán logic đa điều kiện gắn với bối cảnh thực tế. Bộ tiêu chí ReasonBench được giới thiệu để đánh giá chính xác khả năng giải quyết ràng buộc và suy luận thời gian của AI.",
+      "why_it_matters": "Bài viết nhắc nhở sinh viên cần có cái nhìn khách quan về năng lực suy luận thực sự của LLM và không nên quá phụ thuộc vào benchmark chuẩn."
+    },
+    {
+      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "title_vi": "Giải thích và kiểm soát bộ nhớ làm việc của đại lý AI bằng chỉnh sửa đồ thị",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37982",
+      "summary_vi": "Các phương pháp thu gọn ngữ cảnh hiện nay thường cắt giảm hội thoại để tiết kiệm chi phí nhưng lại khó giải thích thông tin nào bị xóa bỏ. Nghiên cứu mới biểu diễn lịch sử tương tác dưới dạng đồ thị, giúp nhà phát triển dễ dàng kiểm soát và hiểu rõ quá trình nén bộ nhớ của đại lý AI.",
+      "why_it_matters": "Kiến thức này rất cần thiết cho sinh viên muốn thiết kế các hệ thống đại lý AI có khả năng tương tác dài hạn và tính giải trình cao."
+    },
+    {
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "title_vi": "Social Lens: Mô phỏng và đánh giá hành vi xã hội của AI trong trò chơi suy luận",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.38043",
+      "summary_vi": "Bài báo ra mắt Social Lens, một nền tảng mã nguồn mở mô phỏng và kiểm thử hành vi xã hội của các mô hình ngôn ngữ qua trò chơi Ma Sói hay Avalon. Việc này giúp phát hiện khả năng lừa dối, thuyết phục hoặc nguy cơ bị thao túng của mô hình trước khi đưa vào ứng dụng thực tế.",
+      "why_it_matters": "Gợi mở hướng đi mới về an toàn AI và nghiên cứu hành vi tương tác đa tác tử cho sinh viên ngành AI."
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "title_vi": "2026 là năm bùng nổ làn sóng 'nghỉ việc vì tốc độ phát triển AI'",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary_vi": "Năm 2026 ghi nhận xu hướng nhiều nhà nghiên cứu AI hàng đầu chủ động nghỉ việc nhằm cảnh báo về tốc độ phát triển công nghệ đang vượt xa tầm kiểm soát an toàn. Sự việc này tạo áp lực lớn lên các cơ quan quản lý trong việc thắt chặt chính sách pháp lý cho cuộc đua siêu trí tuệ nhân tạo.",
+      "why_it_matters": "Cung cấp cho sinh viên góc nhìn toàn diện về khía cạnh đạo đức, chính sách và trách nhiệm xã hội trong ngành công nghiệp AI."
+    }
+  ]
+}
