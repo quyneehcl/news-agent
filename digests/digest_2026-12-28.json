@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-28",
+  "headline_summary": "Các tin tức hôm nay nổi bật với những lo ngại gia tăng về an toàn AI và an ninh mạng, đặc biệt là việc AI bị lợi dụng trong các cuộc tấn công tài chính và đe dọa hệ thống mật mã. Đồng thời, căng thẳng địa chính trị liên quan đến chính sách kiểm soát xuất khẩu chip bán dẫn tiếp tục diễn ra gay gắt. Ở khía cạnh ứng dụng, AI đang đẩy mạnh khả năng cá nhân hóa người dùng từ việc tạo tiện ích giao diện đến sản xuất sản phẩm tại nhà.",
+  "articles": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title_vi": "Ông Trump cảnh báo dự luật xuất khẩu chip có thể khiến cuộc tấn công vào Đài Loan là không thể tránh khỏi",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary_vi": "Tổng thống Donald Trump đã gửi thông điệp cảnh báo các nghị sĩ Đảng Cộng hòa rằng các biện pháp kiểm soát xuất khẩu chip mới có thể dẫn đến hậu quả nghiêm trọng về địa chính trị. Ông nhận định rằng những hạn chế gay gắt này nguy cơ đẩy căng thẳng leo thang thành một cuộc xung đột toàn cầu. Động thái này phản ánh cuộc chiến công nghệ phần cứng AI đang tác động sâu sắc đến chiến lược chính trị quốc tế.",
+      "why_it_matters": "Giúp sinh viên hiểu rõ tầm quan trọng của chuỗi cung ứng bán dẫn và các chính sách địa chính trị tác động trực tiếp đến ngành phần cứng AI."
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title_vi": "Google bổ sung rào chắn bảo vệ ngăn Gemini làm suy yếu hệ thống mã hóa",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary_vi": "Google tuyên bố đang tích hợp các lớp rào chắn an toàn mới nhằm ngăn chặn mô hình Gemini tạo ra các đoạn mã có thể làm suy yếu tính an toàn mật mã. Việc giới hạn khả năng của mô hình AI là một quyết định phức tạp nhằm cân bằng giữa sức mạnh tính toán và an toàn thông tin. Động thái này giúp hạn chế nguy cơ kẻ xấu lợi dụng AI để phá giải các thuật toán bảo mật hiện có.",
+      "why_it_matters": "Giúp sinh viên nhận thức được tầm quan trọng của an toàn AI và các phương pháp thiết lập rào chắn bảo mật trong phát triển mô hình ngôn ngữ lớn."
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "title_vi": "Khu vực Châu Á - Thái Bình Dương khép lại năm 2026 trong báo động đỏ về an ninh mạng",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary_vi": "Khu vực Châu Á - Thái Bình Dương kết thúc năm 2026 với sự gia tăng mạnh mẽ các mối đe dọa an toàn thông tin. Một cuộc tấn công nghi ngờ có sự hỗ trợ của AI đã nhắm vào ngành thanh toán tại Trung Quốc cùng hàng loạt vụ rò rỉ dữ liệu ảnh hưởng đến hàng triệu người. Điều này đặt ra thách thức lớn đối với hạ tầng dữ liệu và an toàn thông tin của toàn khu vực.",
+      "why_it_matters": "Cảnh báo nguy cơ từ việc lạm dụng AI trong tấn công mạng, đòi hỏi sinh viên AI và Data Science phải chú trọng đến bảo mật dữ liệu và an toàn hệ thống."
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_vi": "Các vụ hack tiền điện tử từ Triều Tiên được cho là sử dụng AI và kỹ thuật thao túng tâm lý",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary_vi": "Các hacker được cho là từ Triều Tiên đã ứng dụng trí tuệ nhân tạo cùng kỹ thuật thao túng tâm lý để xâm nhập máy tính của nhân viên các sàn giao dịch tiền điện tử lớn. Ngay trước vụ hack 6,3 tỷ USD khiến Binance phải tạm ngừng rút tiền, ít nhất 5 nhân viên sàn này đã bị tấn công. AI giúp các đợt tấn công giả mạo trở nên tinh vi, tự động và khó phát hiện hơn rất nhiều.",
+      "why_it_matters": "Nhắc nhở sinh viên ngành AI về khía cạnh an toàn thông tin và tầm quan trọng của việc xây dựng các mô hình AI phát hiện gian lận."
+    },
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "title_vi": "In ấn theo cảm hứng là tương lai của ngành sản xuất",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "summary_vi": "Một phong trào mới kết hợp giữa chatbot AI và máy in 3D đang cho phép người dùng tự chế tạo đồ chơi, đạo cụ và đồ gia dụng ngay tại nhà. Thay vì phụ thuộc vào các sản phẩm sản xuất hàng loạt, người dùng có thể tạo ra vật dụng cá nhân hóa bằng câu lệnh AI đơn giản. Sự kết hợp này đánh dấu bước tiến mới trong việc đưa AI vào ứng dụng thực tế sản xuất quy mô nhỏ.",
+      "why_it_matters": "Mở ra góc nhìn mới cho sinh viên về ứng dụng Generative AI trong việc thiết kế sản phẩm và tự động hóa sản xuất phần cứng cá nhân."
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "title_vi": "Chính thức trở thành người dùng widget nhờ khả năng tạo tùy chỉnh của Claude",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "summary_vi": "Tác giả chia sẻ trải nghiệm sử dụng mô hình Claude của Anthropic để tự thiết kế các tiện ích cá nhân hóa trên điện thoại thông minh. Việc này giúp biến giao diện điện thoại thành một không gian làm việc tối ưu và mang tính cá nhân cao thay vì chỉ là tập hợp ứng dụng cố định. Xu hướng AI tạo ứng dụng và giao diện theo yêu cầu đang cá nhân hóa trải nghiệm người dùng ở mức độ chưa từng có.",
+      "why_it_matters": "Minh họa tiềm năng của AI trong việc tự động tạo mã và thiết kế giao diện cá nhân hóa, một kỹ năng thực tế cho sinh viên AI và phát triển phần mềm."
+    }
+  ]
+}
