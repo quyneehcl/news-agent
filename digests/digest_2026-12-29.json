@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-29",
+  "headline_summary": "Các tin tức nổi bật hôm nay tập trung vào những thách thức về an toàn thông tin và địa chính trị trong ngành bán dẫn, cùng với tác động sâu sắc của AI đến thị trường lao động và toán học. Bên cạnh đó, các phương pháp đánh giá năng lực mô hình lớn và chiến lược cạnh tranh cho các startup AI cũng đang được cộng đồng công nghệ quan tâm hàng đầu.",
+  "articles": [
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "title_vi": "Món quà AI mang lại cho người lao động năm 2027 có thể là thêm nhiều lỗ hổng bảo mật cần vá",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary_vi": "Trí tuệ nhân tạo chưa gây ra làn sóng sa thải hàng loạt, nhưng đang gia tăng áp lực lên các lập trình viên cấp thấp. Việc mã nguồn do AI tạo ra ngày càng phổ biến cũng dẫn đến nhiều lỗ hổng an ninh mạng, khiến nhu cầu nhân lực bảo mật tăng cao.",
+      "why_it_matters": "Giúp sinh viên hiểu rõ tầm quan trọng của việc trang bị kiến thức an toàn thông tin song song với kỹ năng lập trình khi AI tự động hóa các tác vụ cơ bản."
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "title_vi": "Trò chơi đoán từ liệu có thể giữ AI trong tầm kiểm soát?",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary_vi": "OpenAI cùng các nhà nghiên cứu đang thử nghiệm phương pháp dùng chỉ số Perplexity để đánh giá và giới hạn năng lực các mô hình AI tiên tiến. Tuy nhiên, cách tiếp cận này vẫn tồn tại một số điểm mù kỹ thuật chưa được giải quyết triệt để.",
+      "why_it_matters": "Đây là góc nhìn quan trọng về kiểm định mô hình và an toàn AI, một trong những chủ đề nghiên cứu cốt lõi hiện nay."
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "title_vi": "Khi OpenAI ra mắt tính năng trong lộ trình của bạn: 5 bài học cho nhà sáng lập AI năm 2027",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary_vi": "Sự mở rộng nhanh chóng của các gã khổng lồ như OpenAI và Anthropic đang trực tiếp đe dọa mô hình kinh doanh của nhiều startup AI. Các chuyên gia đầu tư đã chia sẻ những bài học giúp doanh nghiệp trẻ duy trì lợi thế cạnh tranh và sinh tồn.",
+      "why_it_matters": "Giúp sinh viên định hình tư duy sản phẩm và nhận biết định hướng phát triển thực tế của các ứng dụng AI trên thị trường."
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title_vi": "Ông Trump cảnh báo dự luật xuất khẩu chip có thể khiến đòn tấn công vào Đài Loan trở nên khó tránh khỏi",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary_vi": "Cựu Tổng thống Trump đưa ra cảnh báo tới các nghị sĩ về các chính sách kiểm soát xuất khẩu chip bán dẫn mới. Ông cho rằng những hạn chế này có thể châm ngòi cho các xung đột địa chính trị nghiêm trọng trên toàn cầu.",
+      "why_it_matters": "Giúp sinh viên nắm bắt bức tranh toàn cảnh về chuỗi cung ứng phần cứng và địa chính trị bán dẫn, yếu tố ảnh hưởng trực tiếp đến chi phí tính toán AI."
+    },
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "title_vi": "Kịch tính trong giới toán học chính thức trở thành tâm điểm chú ý",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "summary_vi": "Năm 2026 chứng kiến AI xâm nhập sâu vào cộng đồng toán học, hỗ trợ giải quyết và chứng minh nhiều bài toán phức tạp. Điều này dấy lên những tranh luận nảy lửa về vai trò của nhà toán học trong kỷ nguyên máy tính.",
+      "why_it_matters": "Cho thấy tiềm năng của AI trong việc thúc đẩy nghiên cứu khoa học cơ bản, đặc biệt là ngành toán học và khoa học dữ liệu."
+    },
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "title_vi": "Những nhân vật nguy hiểm nhất trên Internet năm 2026",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "summary_vi": "Danh sách điểm tên những cá nhân và tổ chức ảnh hưởng mạnh mẽ nhất đến không gian mạng năm qua, bao gồm các lãnh đạo AI và hacker. Sự phát triển vượt bậc của AI đã tạo ra cả cơ hội lẫn những rủi ro an ninh mạng khó lường.",
+      "why_it_matters": "Nhắc nhở sinh viên về trách nhiệm đạo đức AI và các khía cạnh an toàn thông tin trong quá trình phát triển công nghệ."
+    }
+  ]
+}
