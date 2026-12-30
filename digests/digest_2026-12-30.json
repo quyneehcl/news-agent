@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-30",
+  "headline_summary": "Các tin tức nổi bật hôm nay tập trung vào bức tranh toàn cảnh của ngành AI cuối năm 2026 và xu hướng chiến lược cho năm 2027. Điểm nhấn lớn bao gồm sự ra mắt các mô hình thế hệ mới từ Google, sự chuyển dịch chi phí huấn luyện và vận hành AI, cùng sự phát triển mạnh mẽ của robot hình người và giao diện não - máy tính (BCI).",
+  "articles": [
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "title_vi": "Những tin tức AI mới nhất được Google công bố trong tháng 12 năm 2026",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "summary_vi": "Google vừa điểm lại các cập nhật AI nổi bật trong tháng 12 năm 2026, bao gồm sự xuất hiện của các mô hình đột phá như Gemini Titanium, Nano Banana 3 và mô hình tạo âm thanh Lyria 4. Động thái này khẳng định bước tiến vượt bậc của Google ở cả phân khúc mô hình nền tảng lẫn các mô hình sáng tạo chuyên biệt. Các công cụ mới hứa hẹn tối ưu hóa trải nghiệm cho cả người dùng phổ thông và cộng đồng lập trình viên.",
+      "why_it_matters": "Giúp sinh viên cập nhật các mô hình AI tiên tiến nhất từ Google để sẵn sàng ứng dụng vào các dự án nghiên cứu và bài toán thực tế."
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "title_vi": "Chi phí sử dụng AI sẽ rẻ hơn nhưng chi phí xây dựng sẽ đắt đỏ hơn trong năm 2027",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary_vi": "Giới đầu tư và các nhà sáng lập dự báo năm 2027 sẽ chứng kiến chi phí truy vấn AI giảm nhờ hạ tầng tối ưu, nhưng chi phí huấn luyện các mô hình tiên phong sẽ tăng vọt. Sự hợp nhất hạ tầng phần cứng và áp lực giá sẽ buộc các phòng nghiên cứu hàng đầu phải tái cấu trúc mô hình kinh doanh. Điều này sẽ định hình lại cách các công ty công nghệ cạnh tranh và phân bổ vốn đầu tư.",
+      "why_it_matters": "Hiểu được bài toán kinh tế và chi phí tính toán giúp sinh viên định hướng tối ưu mô hình và hạ tầng khi triển khai dự án AI."
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "title_vi": "Những khoản đầu tư startup lớn nhất của Nvidia từ năm 2023, từ phòng lab AI đến robot",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary_vi": "Nvidia đã tận dụng nguồn doanh thu khổng lồ từ bán dẫn để đầu tư vào hơn 100 startup AI tiềm năng trong vài năm qua. Danh mục đầu tư của gã khổng lồ này mở rộng từ các phòng nghiên cứu mô hình ngôn ngữ đến các công ty khởi nghiệp về robot hình người và công nghệ sinh học. Chiến lược này giúp Nvidia củng cố hệ sinh thái phần cứng lẫn phần mềm trên toàn thị trường AI.",
+      "why_it_matters": "Cung cấp bản đồ sinh thái AI giúp sinh viên nhận biết các mảng công nghệ đang thu hút dòng vốn và có nhu cầu tuyển dụng cao."
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "title_vi": "CEO XPeng nhận định robot hình người có thể mang lại lợi nhuận cao hơn cả xe điện",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary_vi": "CEO của XPeng dự báo rằng mảng kinh doanh robot hình người sẽ tạo ra nhiều lợi nhuận hơn mảng sản xuất ô tô của công ty trong vòng 3 đến 4 năm tới. Việc kết hợp trí tuệ nhân tạo vào phần cứng tự động hóa đang mở ra cơ hội thương mại hóa khổng lồ cho các tập đoàn công nghệ. Robot hình người đang chuyển mình từ phòng thí nghiệm sang các ứng dụng thực tế trong sản xuất và đời sống.",
+      "why_it_matters": "Cho thấy sự giao thoa mạnh mẽ giữa AI và kỹ thuật điều khiển, mở ra nhiều cơ hội việc làm mới trong lĩnh vực robotics và thị giác máy tính."
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "title_vi": "Liệu một trò chơi đoán từ có thể giúp kiểm soát năng lực của AI?",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary_vi": "Các nhà nghiên cứu đang tìm cách sử dụng phương pháp đánh giá dựa trên trò chơi đoán từ (Perplexity) để đo lường chính xác ranh giới năng lực của các mô hình AI tiên phong. Mặc dù hướng đi này hứa hẹn giúp thiết lập chuẩn an toàn mới, nhiều chuyên gia cảnh báo nó vẫn còn những điểm mù kỹ thuật đáng lo ngại. Việc đánh giá chính xác sự nguy hiểm và năng lực thực sự của AI vẫn là bài toán chưa có lời giải hoàn hảo.",
+      "why_it_matters": "Giúp sinh viên tiếp cận các phương pháp đánh giá mô hình (evaluation benchmarks) và tầm quan trọng của nghiên cứu an toàn AI (AI Safety)."
+    },
+    {
+      "title": "Get Ready for AI in Your Brain",
+      "title_vi": "Sẵn sàng cho sự kết hợp giữa trí tuệ nhân tạo và bộ não con người",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "summary_vi": "Ý tưởng kết hợp trí tuệ con người và AI đang tiến gần hơn tới thực tế nhờ những bước tiến mới trong công nghệ giao diện não - máy tính (BCI). Các nghiên cứu mới tập trung vào việc dùng AI để giải mã tín hiệu thần kinh nhanh chóng và chính xác hơn. Điều này không chỉ hỗ trợ y học phục hồi mà còn hướng tới cách thức tương tác người - máy hoàn toàn mới.",
+      "why_it_matters": "Mở rộng tầm nhìn liên ngành cho sinh viên AI về sự kết hợp giữa xử lý tín hiệu sinh học, khoa học thần kinh và học máy."
+    }
+  ]
+}
