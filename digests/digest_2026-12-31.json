@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-31",
+  "headline_summary": "Các tin tức hôm nay tập trung vào những thách thức mới về quyền riêng tư khi triển khai AI Agent và sự bùng nổ của mảng robot hình người. Đồng thời, ngành công nghệ cũng bắt đầu nhìn nhận thực tế hơn về năng lực thật sự của AI thay vì chỉ dựa vào các tuyên bố truyền thông.",
+  "articles": [
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "title_vi": "Các tác tử AI đang đe dọa quyền riêng tư trực tuyến theo những cách hoàn toàn mới",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "summary_vi": "Sự phát triển của các tác tử AI tự động xử lý công việc cá nhân đang tạo ra những mối đe dọa quyền riêng tư nghiêm trọng hơn nhiều so với quảng cáo mục tiêu truyền thống. Các AI Agent thu thập và xử lý lượng lớn dữ liệu hành vi nhạy cảm để đưa ra quyết định thay cho con người. Điều này đặt ra bài toán cấp thiết về cơ chế bảo mật và quản trị dữ liệu cho hệ thống tự động.",
+      "why_it_matters": "Giúp sinh viên ngành AI và Data Science nhận thức rõ tầm quan trọng của việc tích hợp các cơ chế bảo mật quyền riêng tư khi thiết kế các tác tử AI tự hành."
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "title_vi": "CEO XPeng nhận định robot hình người có thể mang lại lợi nhuận cao hơn xe điện",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary_vi": "Lãnh đạo hãng xe điện XPeng dự báo mảng robot hình người sẽ vượt qua sản xuất ô tô về mặt lợi nhuận trong vòng 3 đến 4 năm tới. Doanh nghiệp đang đẩy mạnh tích hợp các mô hình trí tuệ nhân tạo tiên tiến vào phần cứng robot để chuẩn bị thương mại hóa quy mô lớn. Đây là bước chuyển dịch quan trọng từ AI phần mềm sang AI điều khiển thiết bị vật lý.",
+      "why_it_matters": "Gợi mở hướng đi nghề nghiệp triển vọng cho sinh viên trong lĩnh vực AI Robotics và điều khiển tự động hóa."
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title_vi": "Meta vẽ ra bức tranh tươi sáng về AI nhưng lãnh đạo cấp cao lại có quan điểm trái ngược trong nội bộ",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary_vi": "Các thông tin rò rỉ cho thấy giám đốc AI của Meta bày tỏ sự hoài nghi về khả năng thực tế của các mô hình AI hiện tại, trái ngược với những tuyên bố hào nhoáng ngoài thị trường. Bức tranh nội bộ phản ánh những rào cản kỹ thuật khổng lồ mà các tập đoàn lớn đang phải đối mặt trong việc phát triển AI thế hệ mới. Sự chênh lệch này cho thấy khoảng cách giữa kỳ vọng thương mại và năng lực công nghệ thực tế.",
+      "why_it_matters": "Cung cấp cái nhìn thực tế giúp sinh viên đánh giá đúng giới hạn công nghệ hiện tại và không bị ảnh hưởng bởi những thông tin thổi phồng."
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "title_vi": "Cách tắt các cửa sổ AI gợi ý tự động trong Google Docs",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary_vi": "Bài viết chia sẻ cách người dùng có thể vô hiệu hóa các tính năng gợi ý viết tự động của Gemini tích hợp sẵn trong Google Docs. Nhiều người dùng cảm thấy các cửa sổ bật lên này gây xao nhãng và ảnh hưởng tiêu cực tới trải nghiệm làm việc. Điều này phản ánh phản ứng của thị trường khi tính năng AI bị đưa vào sản phẩm một cách quá đà.",
+      "why_it_matters": "Nhắc nhở sinh viên về tầm quan trọng của việc tối ưu hóa trải nghiệm người dùng (UX) khi đưa tính năng AI vào sản phẩm thực tế."
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "title_vi": "TechCrunch tổng kết những bài viết điều tra công nghệ đáng chú ý nhất năm 2026",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary_vi": "TechCrunch điểm lại các bài báo điều tra hàng đầu trong năm 2026 bao quát các lĩnh vực trí tuệ nhân tạo, an ninh mạng, xe tự hành và vốn đầu tư mạo hiểm. Các góc nhìn độc quyền đã làm hé lộ nhiều góc khuất và chuyển biến quan trọng của bức tranh công nghệ toàn cầu. Bài tổng hợp mang đến cái nhìn toàn cảnh về những xu hướng cốt lõi định hình ngành công nghệ trong năm.",
+      "why_it_matters": "Giúp sinh viên dễ dàng nắm bắt các điểm nóng và bức tranh toàn cảnh về thị trường công nghệ cũng như xu hướng đầu tư AI."
+    }
+  ]
+}
