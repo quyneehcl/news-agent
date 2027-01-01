@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "headline_summary": "Điểm tin hôm nay nổi bật với việc AI bắt đầu tự phát minh ra những lý thuyết toán học hoàn toàn mới, đánh dấu bước tiến vượt bậc trong khả năng tự khám phá tri thức. Bên cạnh đó, sự thoái trào và thất bại của nhiều dự án AI đình đám cũng mang đến bức tranh toàn cảnh về thách thức thương mại hóa. Cuối cùng, việc ứng dụng AI ghi chép trong y tế tiếp tục đặt ra nhiều bài toán quan trọng về đạo đức và quyền riêng tư dữ liệu.",
+  "articles": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "title_vi": "Trí tuệ nhân tạo đang tự sáng tạo ra các phương pháp toán học mới khiến cả chuyên gia cũng thấy lạ lẫm",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary_vi": "Các hệ thống AI hiện đại bắt đầu tự đưa ra các ý tưởng và công thức toán học mới lạ mà con người chưa từng khám phá ra trước đây. Điều này mở ra triển vọng AI không chỉ học từ dữ liệu có sẵn mà còn có thể trở thành công cụ hỗ trợ các nhà khoa học tìm kiếm tri thức mới.",
+      "why_it_matters": "Đây là minh chứng cho thấy xu hướng phát triển của AI đang chuyển từ mô hình học máy truyền thống sang khả năng tự suy luận và khám phá tri thức khoa học."
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "title_vi": "Nghĩa địa AI: Danh sách các dự án và công ty khởi nghiệp đã thất bại",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary_vi": "Tổng hợp những dự án AI lớn và startup không đạt được kỳ vọng hoặc buộc phải đóng cửa trong thời gian qua. Danh sách điểm lại nhiều thất bại đáng chú ý từ các tập đoàn công nghệ lớn như sự trì hoãn nâng cấp Siri của Apple hay đợt ra mắt siêu ứng dụng không thành công của OpenAI.",
+      "why_it_matters": "Bài viết giúp sinh viên hiểu rõ rào cản giữa nghiên cứu lý thuyết và việc thương mại hóa một sản phẩm AI thực tế trên thị trường."
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "title_vi": "Góc nhìn từ y tá: Những điều bệnh nhân cần biết về trợ lý ghi chép y tế bằng AI",
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "summary_vi": "Công nghệ AI chuyển âm và ghi chép tự động đang ngày càng phổ biến tại các phòng khám để hỗ trợ bác sĩ ghi lại hội thoại với bệnh nhân. Bài viết phân tích các lợi ích về mặt quản lý dữ liệu cùng những rủi ro liên quan đến độ chính xác và quyền riêng tư của bệnh nhân.",
+      "why_it_matters": "Sinh viên Data Science và AI có thể học hỏi từ trường hợp thực tế này về thách thức xử lý dữ liệu nhạy cảm và trách nhiệm đạo đức khi triển khai AI trong y tế."
+    }
+  ]
+}
